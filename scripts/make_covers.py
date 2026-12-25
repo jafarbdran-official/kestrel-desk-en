@@ -1,8 +1,8 @@
 import os, re, json, hashlib
-ACCENT = {"Data Leaks": ("#c9a227", "#e7c766"), "Corporate Security": ("#b8873a", "#e3b878"),
-          "Vulnerabilities": ("#c9a227", "#f0d693"), "Ransomware": ("#a8562f", "#e0a072"),
-          "Privacy": ("#6f8f6a", "#a8c39f"), "Tech News": ("#4f7fb5", "#9dc0e3"),
-          "Devices": ("#8a7fb5", "#c3b6e6"), "Articles": ("#c9a227", "#e7c766"), "Research": ("#5f8f8a", "#a3c9c4")}
+PALETTE = [("#c9a227", "#e7c766"), ("#b8873a", "#e3b878"), ("#a8562f", "#e0a072"),
+           ("#6f8f6a", "#a8c39f"), ("#4f7fb5", "#9dc0e3"), ("#8a7fb5", "#c3b6e6"), ("#5f8f8a", "#a3c9c4")]
+def accent(cat):
+    return PALETTE[sum(ord(c) for c in cat) % len(PALETTE)]
 def wrap(text, max_chars):
     words, lines, cur = text.split(), [], ""
     for w in words:
@@ -16,7 +16,7 @@ def build(slug, title, cat):
     h = int(hashlib.sha1(slug.encode()).hexdigest(), 16)
     ang = 25 + (h % 40)                      # gradient angle varies per article
     cx, cy = 0.55 + ((h >> 8) % 40) / 100, 0.15 + ((h >> 16) % 30) / 100
-    a1, a2 = ACCENT.get(cat, ("#c9a227", "#e7c766"))
+    a1, a2 = accent(cat)
     lines = wrap(title, 30 if len(title) < 90 else 34)
     fs = 62 if len(lines) <= 3 else 54
     y0 = 300 - (len(lines) - 1) * fs * 0.62
