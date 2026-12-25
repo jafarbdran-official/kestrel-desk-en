@@ -4,7 +4,7 @@ date: "2026-12-25"
 category: "Data Leaks"
 slug: "kfc-japan-breach-prepaid-card-pins"
 summary: "KFC Japan has disclosed that unauthorised access took place on 18 December 2026 against a cloud-based data analytics service run by an external vendor, that operations to extract customer data followed the same day, and that the company discovered the intrusion on 19 December. Personal data belonging to members of its app may have leaked."
-cover: "/assets/covers-neutral/data-leaks.svg"
+cover: "/assets/covers/kfc-japan-breach-prepaid-card-pins.webp"
 ---
 
 KFC Japan has disclosed that unauthorised access took place on 18 December 2026 against a cloud-based data analytics service run by an external vendor, that operations to extract customer data followed the same day, and that the company discovered the intrusion on 19 December. Personal data belonging to members of its app may have leaked.

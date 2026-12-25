@@ -4,7 +4,7 @@ date: "2026-12-25"
 category: "Data Leaks"
 slug: "egypt-six-universities-7-76-million-records-claim"
 summary: "Marwa Burayṣ, a member of Egypt's House of Representatives, filed a briefing request to the communications and higher education ministers over how well personal data is protected in government bodies, after records attributed to six public universities circulated at about 7.76 million records, and she stated plainly that the accuracy of the information and the size of the breach have not been verified."
-cover: "/assets/covers-neutral/data-leaks.svg"
+cover: "/assets/covers/egypt-six-universities-7-76-million-records-claim.webp"
 ---
 
 Marwa Burayṣ, a member of Egypt's House of Representatives, filed a briefing request to the communications and higher education ministers over how well personal data is protected in government bodies, after records attributed to six public universities circulated at about 7.76 million records, and she stated plainly that the accuracy of the information and the size of the breach have not been verified.

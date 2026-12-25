@@ -4,7 +4,7 @@ date: "2026-12-25"
 category: "Data Leaks"
 slug: "hotel-forms-vendor-629-properties"
 summary: "The Japanese company Activalues, which operates the booking and enquiry forms hotels use, announced on 8 December and updated its notice on 23 December that unauthorised access was confirmed on 5 December to a function displaying application results in its talkappi service, and that the impact reached 210 companies and 629 properties, according to lainyzine on 25 December and Toyoko Inn's official"
-cover: "/assets/covers-neutral/data-leaks.svg"
+cover: "/assets/covers/hotel-forms-vendor-629-properties.webp"
 ---
 
 The Japanese company Activalues, which operates the booking and enquiry forms hotels use, announced on 8 December and updated its notice on 23 December that unauthorised access was confirmed on 5 December to a function displaying application results in its talkappi service, and that the impact reached 210 companies and 629 properties, according to lainyzine on 25 December and Toyoko Inn's official notice of 17 December. The company said no server intrusion and no access to the admin panel or its other services had been confirmed, and that the flaw that allowed application data to be displayed had been fixed.

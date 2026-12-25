@@ -4,7 +4,7 @@ date: "2026-12-25"
 category: "Data Leaks"
 slug: "morocco-kazoo-arrest-100000-patients-data"
 summary: "Moroccan authorities announced the arrest of the operator of the Kazu group used to reach health data belonging to tens of thousands, in a case that overlaps with a health data breach in New Zealand, while the fate of the data taken remains unknown."
-cover: "/assets/covers-neutral/data-leaks.svg"
+cover: "/assets/covers/morocco-kazoo-arrest-100000-patients-data.webp"
 ---
 
 Moroccan authorities announced the arrest of the operator of the Kazu group used to reach health data belonging to tens of thousands, in a case that overlaps with a health data breach in New Zealand, while the fate of the data taken remains unknown.

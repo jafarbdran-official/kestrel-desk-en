@@ -4,7 +4,7 @@ date: "2026-12-25"
 category: "Corporate Security"
 slug: "whatsapp-session-theft-small-business-acronis"
 summary: "Acronis research documented the theft of WhatsApp sessions at small businesses through files sent to employees that register the device as trusted, so logging out is no longer enough to push the attacker out of the account."
-cover: "/assets/covers-neutral/corporate-security.svg"
+cover: "/assets/covers/whatsapp-session-theft-small-business-acronis.webp"
 ---
 
 Acronis research documented the theft of WhatsApp sessions at small businesses through files sent to employees that register the device as trusted, so logging out is no longer enough to push the attacker out of the account.

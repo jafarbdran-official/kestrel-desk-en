@@ -4,7 +4,7 @@ date: "2026-12-25"
 category: "Corporate Security"
 slug: "uae-sms-sender-id-deadline-31-december"
 summary: "31 December 2026 is the deadline the UAE's Telecommunications and Digital Government Regulatory Authority set for stopping unregistered sender IDs in the commercial messaging system, after an investigation showed a spoofer using an approved sender's name was working through an intermediary rather than the entity itself."
-cover: "/assets/covers-neutral/corporate-security.svg"
+cover: "/assets/covers/uae-sms-sender-id-deadline-31-december.webp"
 ---
 
 31 December 2026 is the deadline the UAE's Telecommunications and Digital Government Regulatory Authority set for stopping unregistered sender IDs in the commercial messaging system, after an investigation showed a spoofer using an approved sender's name was working through an intermediary rather than the entity itself.

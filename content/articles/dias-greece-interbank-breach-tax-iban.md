@@ -4,7 +4,7 @@ date: "2026-12-25"
 category: "Data Leaks"
 slug: "dias-greece-interbank-breach-tax-iban"
 summary: "DIAS, the company that runs Greece's interbank payment system, said an attack using artificial intelligence tools hit it on the morning of Monday 21 December 2026, that the attack was detected and handled immediately without disrupting payment services, and that its investigation identified a limited leak of personal data."
-cover: "/assets/covers-neutral/data-leaks.svg"
+cover: "/assets/covers/dias-greece-interbank-breach-tax-iban.webp"
 ---
 
 DIAS, the company that runs Greece's interbank payment system, said an attack using artificial intelligence tools hit it on the morning of Monday 21 December 2026, that the attack was detected and handled immediately without disrupting payment services, and that its investigation identified a limited leak of personal data.

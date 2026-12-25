@@ -4,7 +4,7 @@ date: "2026-12-25"
 category: "Data Leaks"
 slug: "japan-sumitomo-mitsui-trust-portal-850-pins"
 summary: "Sumitomo Mitsui Trust Bank announced on 21 December that its online portal Sumitomo Mitsui Trust Life Guide and related systems suffered unauthorised access and that customer information may have leaked, according to ASCII.jp on 22 December and Japanities the same day, citing the Japanese announcement. The data involved reaches about 3.77 million records: some 3.6 million relating to defined-contr"
-cover: "/assets/covers-neutral/data-leaks.svg"
+cover: "/assets/covers/japan-sumitomo-mitsui-trust-portal-850-pins.webp"
 ---
 
 Sumitomo Mitsui Trust Bank announced on 21 December that its online portal Sumitomo Mitsui Trust Life Guide and related systems suffered unauthorised access and that customer information may have leaked, according to ASCII.jp on 22 December and Japanities the same day, citing the Japanese announcement. The data involved reaches about 3.77 million records: some 3.6 million relating to defined-contribution pensions, and about 170,000 savings plan applications.
