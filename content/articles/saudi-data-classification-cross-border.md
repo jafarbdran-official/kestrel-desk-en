@@ -5,6 +5,7 @@ category: "Privacy"
 slug: "saudi-data-classification-cross-border"
 summary: "Saudi Arabia's Data and Artificial Intelligence Authority, SDAIA, has published draft amendments to the national Data Classification Policy for public consultation, which opened on 26 November 2026 and closes on 26 December, according to Bird & Bird on 16 December and Pinsent Masons on 22 December. The policy sets the framework for classifying data by the impact of unauthorised disclosure and had "
 cover: "/assets/covers/saudi-data-classification-cross-border.webp"
+tags: ["Saudi Arabia", "SDAIA", "data classification", "data sovereignty", "data protection", "artificial intelligence"]
 ---
 
 Saudi Arabia's Data and Artificial Intelligence Authority, SDAIA, has published draft amendments to the national Data Classification Policy for public consultation, which opened on 26 November 2026 and closes on 26 December, according to Bird & Bird on 16 December and Pinsent Masons on 22 December. The policy sets the framework for classifying data by the impact of unauthorised disclosure and had until now been aimed mainly at the public sector, while the amendment widens its scope and makes classification the central matter on which storage, transfer outside the Kingdom, access and the "preservation of data sovereignty" depend.
@@ -24,5 +25,3 @@ The decision an official at a Saudi company or a company operating in Saudi Arab
 One point on artificial intelligence remains, and it explains the timing: models and tools need data to train and to work, and classification is what will decide which data may reach which tool. An organisation that does not classify will not know which data it gave to which model, and that is a question it will be asked.
 
 What we do not know: whether the final wording will be adopted as drafted, what the impact assessment criteria the National Data Management Office will issue are, whether the data sovereignty policy will add localisation obligations, and how entities will handle mixed data. The consultation closes on 26 December and the final wording has not been published.
-
-Cover description (style 2, no source text, logo only): metal archive shelves in a dark warehouse with small lamps on each shelf, no people and no logos. Category: Privacy. Tags: Saudi Arabia, SDAIA, data classification, data sovereignty, data protection, artificial intelligence.

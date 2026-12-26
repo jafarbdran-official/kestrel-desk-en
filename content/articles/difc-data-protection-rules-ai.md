@@ -5,6 +5,7 @@ category: "Privacy"
 slug: "difc-data-protection-rules-ai"
 summary: "The Dubai International Financial Centre announced on 22 December the enactment of its updated Data Protection Regulations, saying they strengthen the framework for the use of artificial intelligence and advanced systems that process personal data, according to the Centre's statement carried by the Emirates News Agency the same day. The changes include significant updates to Regulation 10 and intr"
 cover: "/assets/covers/difc-data-protection-rules-ai.webp"
+tags: ["DIFC", "data protection", "artificial intelligence", "accreditation", "compliance", "financial institutions"]
 ---
 
 The Dubai International Financial Centre announced on 22 December the enactment of its updated Data Protection Regulations, saying they strengthen the framework for the use of artificial intelligence and advanced systems that process personal data, according to the Centre's statement carried by the Emirates News Agency the same day. The changes include significant updates to Regulation 10 and introduce a new Regulation 11 on accreditation and certification, and the Centre's Commissioner of Data Protection and Chief Legal Officer, Jacques Visser, said the new rules set clearer rules for accountability, stronger safeguards and effective regulatory oversight, supporting the Centre's vision to be the world's first AI-native financial centre.
@@ -26,5 +27,3 @@ The decision a compliance or risk officer at a Gulf financial institution should
 There is a wider lesson for institutions in the region: the direction in financial centres is a shift from regulating data processing to regulating who decides what happens to data. A firm that writes a clear internal policy for tool use will be ready for any later rules, because the question will stay the same: who decided to put this data into this system, and why.
 
 What we do not know: the full text of the amendments and their detailed effective dates, the accreditation criteria in Regulation 11, and whether certification will be required of every provider or of certain categories. The statement announced the principle and published no timetable.
-
-Cover description (style 2, no source text, logo only): the glass facade of a financial tower at sunset with a cloud reflected in the glass, no people and no logos. Category: Privacy. Tags: DIFC, data protection, artificial intelligence, accreditation, compliance, financial institutions.

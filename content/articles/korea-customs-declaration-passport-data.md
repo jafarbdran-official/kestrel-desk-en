@@ -5,6 +5,7 @@ category: "Data Leaks"
 slug: "korea-customs-declaration-passport-data"
 summary: "South Korea's Korea Customs Service said on Friday 25 December that around 860,000 people may have had their data exposed after abnormal access to its online customs declaration website for travellers, and that it detected the unusual access on Tuesday 22 December and blocked the connection immediately. The agency said the potentially leaked data was collected over about five years and includes na"
 cover: "/assets/covers/korea-customs-declaration-passport-data.webp"
+tags: ["South Korea", "customs", "traveller data", "passports", "data retention", "phishing"]
 ---
 
 South Korea's Korea Customs Service said on Friday 25 December that around 860,000 people may have had their data exposed after abnormal access to its online customs declaration website for travellers, and that it detected the unusual access on Tuesday 22 December and blocked the connection immediately. The agency said the potentially leaked data was collected over about five years and includes names, dates of birth, the first three digits of passport numbers, some customs declaration records, the number of accompanying family members and whether the person was a flight crew member.
@@ -28,5 +29,3 @@ The decision an official responsible for a public services portal in an Arab cou
 What remains for the traveller: watch for messages claiming to be from customs in the coming weeks, do not enter passport data into a link that arrives by message, and be wary of a call asking to confirm a "pending declaration" or pay a fine.
 
 What we do not know yet: who carried out the attack, why the agency described it as AI-assisted, the exact time window of the exposed records, and whether complete passport numbers left or stayed masked as the agency said. The agency said the investigation continues.
-
-Cover description (style 2, no source text, logo only): an arrival hall in an international airport at night, travellers filling forms on their phones, a lit information board with no readable text, no logos. Category: تسريبات البيانات. Tags: South Korea, customs, traveller data, passports, data retention, phishing.

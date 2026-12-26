@@ -5,6 +5,7 @@ category: "Data Leaks"
 slug: "supre-card-skimming-six-weeks-checkout"
 summary: "The Australian fashion retailer Supré said more than 32,000 customers may have had their card details stolen in a skimming attack on its site, as ABC reported on 24 December and The Hacker News on 26 December. The company said the malicious code was present on the checkout page from 10 November to 24 December, that it had removed it, and that it had notified everyone it believes may be affected. S"
 cover: "/assets/covers/supre-card-skimming-six-weeks-checkout.webp"
+tags: ["Supré", "card skimming", "e-commerce", "WebRTC", "third-party code", "Australia"]
 ---
 
 The Australian fashion retailer Supré said more than 32,000 customers may have had their card details stolen in a skimming attack on its site, as ABC reported on 24 December and The Hacker News on 26 December. The company said the malicious code was present on the checkout page from 10 November to 24 December, that it had removed it, and that it had notified everyone it believes may be affected. SBS reported the stated figure as 32,462 customers, and that the company said an external website analytics service was the cause and was disabled when the issue was detected.
@@ -24,5 +25,3 @@ The decision an official at an Arab online store should take comes down to four 
 For the customer there is one simple decision: if you paid at a store during a suspect period, watch your statement for at least two weeks, and request a new card if any charge you do not recognise appears, because a stolen card is usually used weeks later, not the same day.
 
 What we do not know: whether the cards were actually used, exactly how many people had data stolen, whether the company will disclose details of the supplier through which the code entered, and whether the providers where the scripts were hosted will change their practices. What we know is that six weeks passed before detection, and that detection came from outside researchers, not from the store.
-
-Cover description (style 2, no source text, logo only): a phone screen showing a lit checkout page in a car at night, light reflecting on the glass, no faces and no logos. Category: Data breaches. Tags: Supré, card skimming, e-commerce, WebRTC, third-party code, Australia.

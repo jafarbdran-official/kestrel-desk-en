@@ -5,6 +5,7 @@ category: "Privacy"
 slug: "algeria-telecom-fines-subscriber-files"
 summary: "Algeria's postal and electronic communications regulator announced in a statement dated 17 December financial penalties on the three mobile operators totalling 411.07 million dinars, about $2.9 million at the exchange rate Rio Times cited on 21 December, as TSA reported the same day. The fines split into 248.96 million dinars for Mobilis, 110.12 million for Ooredoo and 51.98 million for Djezzy, th"
 cover: "/assets/covers/algeria-telecom-fines-subscriber-files.webp"
+tags: ["Algeria", "telecom", "subscriber identification", "fines", "quality of service", "Mobilis"]
 ---
 
 Algeria's postal and electronic communications regulator announced in a statement dated 17 December financial penalties on the three mobile operators totalling 411.07 million dinars, about $2.9 million at the exchange rate Rio Times cited on 21 December, as TSA reported the same day. The fines split into 248.96 million dinars for Mobilis, 110.12 million for Ooredoo and 51.98 million for Djezzy, the third series of financial sanctions since 2022.
@@ -24,5 +25,3 @@ The decision an official at an Arab telecom company should take after reading th
 For the user there is one simple decision: a SIM bought without identity is a SIM that can be used in your name or against you, and asking for ID at purchase is not humiliation but the link that makes it possible to know who sent the message extorting you.
 
 What we do not know: the detail of the breaches per operator, whether the fines will be challenged in court, whether the measurement indicators were published, and whether the oversight method changed between 2024 and 2026. The statement gave totals and general reasons and published no measurement tables.
-
-Cover description (style 2, no source text, logo only): a shelf of packaged phone SIMs with an open notebook and a pen in front of it, no faces and no logos. Category: Tech News. Tags: Algeria, telecom, subscriber identification, fines, quality of service, Mobilis.
