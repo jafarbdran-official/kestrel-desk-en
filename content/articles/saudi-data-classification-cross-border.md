@@ -1,0 +1,28 @@
+---
+title: "Saudi Arabia: data classification is now the switch that decides where data is stored and whether it leaves the country"
+date: "2026-12-26"
+category: "Privacy"
+slug: "saudi-data-classification-cross-border"
+summary: "Saudi Arabia's Data and Artificial Intelligence Authority, SDAIA, has published draft amendments to the national Data Classification Policy for public consultation, which opened on 26 November 2026 and closes on 26 December, according to Bird & Bird on 16 December and Pinsent Masons on 22 December. The policy sets the framework for classifying data by the impact of unauthorised disclosure and had "
+cover: "/assets/covers/saudi-data-classification-cross-border.webp"
+---
+
+Saudi Arabia's Data and Artificial Intelligence Authority, SDAIA, has published draft amendments to the national Data Classification Policy for public consultation, which opened on 26 November 2026 and closes on 26 December, according to Bird & Bird on 16 December and Pinsent Masons on 22 December. The policy sets the framework for classifying data by the impact of unauthorised disclosure and had until now been aimed mainly at the public sector, while the amendment widens its scope and makes classification the central matter on which storage, transfer outside the Kingdom, access and the "preservation of data sovereignty" depend.
+
+The amendment keeps four levels, Top Secret, Secret, Restricted and Public, with the higher levels defined by their impact on the national economy, sensitive national infrastructure and natural resources. It extends the scope to certain private sector data, including data processed under outsourcing or privatisation arrangements, data obtained from a public entity, and all data of entities SDAIA designates as "Critical and Sensitive Entities". It requires entities to classify their data at the point of creation, based on an impact assessment using criteria the National Data Management Office has not yet issued, and to apply the highest level to any dataset carrying more than one level.
+
+The point worth pausing on is that classification is no longer an internal description but an operating switch: it decides where data is stored, whether it may be transferred outside the Kingdom, who reaches it, and how it is handled at a third party. Both analyses point to a wider signal: the reference to a "Data Sovereignty Public Policy" not yet issued, which may be a prelude to broader data localisation, though the extent of any obligations is not confirmed.
+
+The technical precondition that makes this amendment real or paper is the point of creation. The policy asks that a thing be classified when it is created, not after the system fills up. An organisation that waits for a review to assign classifications will face millions of records nobody knows who created or for what purpose, and its decision on each record will be a guess. One that sets classification at the point of writing holds a single clear answer later, and can show a reviewer that a decision to move or share was built on a basis.
+
+Who is actually exposed here? Not the public sector alone. A private company working under government outsourcing, or that obtained data from a public entity, or that SDAIA designated a critical and sensitive entity, falls inside the scope without having its name in a dedicated law of its own. That means many companies that do not consider themselves "government" will find themselves bound by classification, record-keeping and approval rules when dealing with a third party.
+
+Who thinks they are exposed but is not? Someone handling only public data, or working in a market unrelated to the entities named. But that exception itself should be read with care, because one analysis noted the scope's wording is currently broad and may support wider application, and that clarifying it is left to the consultation.
+
+The decision an official at a Saudi company or a company operating in Saudi Arabia should take comes down to four points. First, inventory what government or government-origin data it holds, because that inventory decides whether it is in scope. Second, set classification at creation in new systems and start inventorying old ones, because retroactive classification of everything is impossible. Third, the rule that the highest level prevails means one record can raise the classification of a whole dataset, so the organisation needs automated review rather than human review of every table. Fourth, do not contract a third party on "restricted" or higher data before knowing the approval procedure, because prior approval becomes a condition rather than a formality.
+
+One point on artificial intelligence remains, and it explains the timing: models and tools need data to train and to work, and classification is what will decide which data may reach which tool. An organisation that does not classify will not know which data it gave to which model, and that is a question it will be asked.
+
+What we do not know: whether the final wording will be adopted as drafted, what the impact assessment criteria the National Data Management Office will issue are, whether the data sovereignty policy will add localisation obligations, and how entities will handle mixed data. The consultation closes on 26 December and the final wording has not been published.
+
+Cover description (style 2, no source text, logo only): metal archive shelves in a dark warehouse with small lamps on each shelf, no people and no logos. Category: Privacy. Tags: Saudi Arabia, SDAIA, data classification, data sovereignty, data protection, artificial intelligence.
