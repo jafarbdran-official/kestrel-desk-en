@@ -1,13 +1,20 @@
 ---
 title: "Egypt: 7.76 million records for six public universities, and the right parliamentary question is not whether the leak is real"
 date: "2026-12-25"
+updated: "2026-12-27"
 category: "Data Leaks"
 slug: "egypt-six-universities-7-76-million-records-claim"
 summary: "Marwa Burayṣ, a member of Egypt's House of Representatives, filed a briefing request to the communications and higher education ministers over how well personal data is protected in government bodies, after records attributed to six public universities circulated at about 7.76 million records, and she stated plainly that the accuracy of the information and the size of the breach have not been verified."
 cover: "/assets/covers/egypt-six-universities-7-76-million-records-claim.webp"
 ---
 
-Marwa Burayṣ, a member of Egypt's House of Representatives, filed a briefing request to the communications and higher education ministers over how well personal data is protected in government bodies, after records attributed to six public universities circulated at about 7.76 million records, and she stated plainly that the accuracy of the information and the size of the breach have not been verified.
+Update, 27 December 2026: we added two paragraphs to this article on the executive regulations of personal data protection law 151 of 2020 arriving more than five years late, and on the published figure never having been counted by anyone. The address and the original publication date are unchanged.
+
+That phrase, "not independently verified", is the most important thing in the story, because it means the large number carried across pages is not the result of an investigation but circulated material. Anyone reading 7.76 million assumes somebody counted them, when in fact nobody has counted them yet. The difference between a declared number and a verified one is not a journalistic detail; it is the difference between an incident that is managed and one managed by rumour.
+
+The context the MP supplied makes the matter wider than universities: the personal data protection law 151 of 2020 was issued, but its executive regulations were delayed more than five years although the law set a six-month deadline, before they came by decree 816 of 2025. Institutions therefore lived for years in a position where the rule was announced and the details absent, a position in which a government official does not know exactly what to do and a citizen does not know what he is owed.
+
+<p>For comparison, we have published earlier on <a href="/2026/12/saudi-data-classification-cross-border.html">data classification in Saudi Arabia</a>, <a href="/2026/12/difc-data-protection-rules-ai.html">data protection rules at DIFC</a> and <a href="/2026/12/algeria-telecom-fines-subscriber-files.html">subscriber files in Algeria</a>.</p>
 
 Marwa Burayṣ, a member of Egypt's House of Representatives, filed a briefing request to the ministers of communications and information technology and of higher education and scientific research concerning the effectiveness of personal data protection inside government bodies and whether public spending on digital transformation projects actually secures databases, according to reports published by Al-Masry Al-Youm and Al-Nahar on 24 December. The request rests on the circulation of electronic records attributed to six public universities, Cairo, Benha, Kafr El-Sheikh, South Valley, Sadat City and Al-Asher, with a declared total approaching 7.76 million records spread across 87 electronic tables, containing, according to what is circulating, personal, academic and administrative data, among it national ID numbers, passport data, phone numbers and login credentials for some systems.
 
