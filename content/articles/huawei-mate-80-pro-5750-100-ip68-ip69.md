@@ -21,3 +21,5 @@ A 50MP main camera with an f/1.4 to f/4.0 variable aperture and OIS, a 40MP ultr
 ### Memory and battery
 
 16GB of RAM and 512GB of storage, with no external card support. A 5750mAh battery with up to 100W wired and up to 80W wireless charging. It runs EMUI 15.0. The official specifications page lists no price or launch date. Check the official store in your country.
+
+My view: 80W wireless charging and the variable aperture stand out on the page, while real performance needs independent reviews.

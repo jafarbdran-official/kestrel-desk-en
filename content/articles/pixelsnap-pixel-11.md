@@ -21,3 +21,5 @@ Three new Pixelsnap Ring Stand colors: Canyon, Olive and Obsidian.
 ### Prices
 
 The post does not list accessory prices. Check the Google Store.
+
+My view: minor news next to the phones, but a clear case is a common request.

@@ -41,3 +41,5 @@ There is no price for either version, no list of specific markets and no final s
 ### My take
 
 The most important thing in these leaks is not the date but the design: the pattern called the floating cat on the back looks like what Chinese makers usually do in the mid-range to attract people who want a phone that looks different. That may be a winning card in the Arab market, where looks sell before numbers.
+
+But the class Reno works in has become very crowded, and the Snapdragon 7 Gen 4 alone is not enough to compete now that other companies have spread stronger chips at the same price. The device's success will be measured by its price more than by any specification, and OPPO has not announced the price yet.

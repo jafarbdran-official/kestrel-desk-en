@@ -47,3 +47,5 @@ The budget tablet market in the Arab region rests on two uses: education and wat
 ### My take
 
 This tablet understands its job well: a large screen, a huge battery and a low price, with clear compromises in performance. That is the right shape for a budget tablet, because whoever buys it does not want to run heavy games but to watch, read and make calls.
+
+The number worth pausing on is 1,400 charging cycles: OPPO states the battery's lifespan openly, which is rare in this class. If companies announced this figure for all their devices, choosing would be much easier, because battery life is what actually determines a tablet's life.

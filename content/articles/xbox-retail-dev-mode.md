@@ -45,3 +45,5 @@ But the biggest obstacle remains outside these changes: access to the market. Pu
 ### My take
 
 The most important thing here is not FSR but the end of prior approval of ideas. The idea that a small studio waits two weeks to learn whether its concept is accepted is exactly the kind of obstacle that pushes developers towards the PC. Removing that step says Microsoft wants to hear about games after they are made, not before they are started.
+
+But a partial unlock remains partial: a retail console with missing features is not the same as a development kit, and it may create problems that are hard to diagnose because the difference between the two devices is not explained. I hope Microsoft publishes a clear table of what is missing, so a developer knows when real hardware is needed.

@@ -45,3 +45,5 @@ It is not certain the Olive Green version will reach Middle East markets, becaus
 ### My take
 
 Launching a new colour has become a cheap substitute for launching a device. That is not a flaw in itself, but it shows that the innovation cycle in the flagship class has become slower than the marketing cycle. Companies need news every two months, hardware does not change every two months, so they fill the gap with colours.
+
+What deserves attention is the price more than the colour. If the Olive Green version comes only in the top configuration, it is a cost increase rather than an extra option, and the buyer should know that before deciding.

@@ -17,3 +17,5 @@ According to the release, M6 has up to a 12-core CPU (two more cores than before
 ### Who is it for?
 
 Apple targets families, students, aspiring creators and small businesses. The device runs macOS 27.
+
+My take: owners of an M1 or Intel iMac will feel the difference, while M4 owners will see a much smaller jump than the headlines suggest. Read Apple's comparisons carefully, since each figure is measured against a specific machine. I did not read the price and availability date in the part of the release covered here, so check Apple's official page.

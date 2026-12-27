@@ -39,3 +39,5 @@ In separate news, IT之家 noted on 7 December that the same version added an en
 ### My take
 
 The most important thing in this update is not the AI bar or the wallpapers but the iCloud entry. A company building a fully closed system is opening a door to a competitor's service, which means it realises its users also own Apple devices and need their files. That is a practical admission that complete lock-in is no longer possible.
+
+On the other hand, the sheer number of small features in one update makes it hard for a user to know what actually changed. I wish Huawei would publish brief notes with five items instead of a long list, because a feature the user does not know about does not exist. I would add that unlimited availability does not mean every device will receive the update the same day, only that the company no longer limits the number of users, and distribution still comes in batches by model and region.

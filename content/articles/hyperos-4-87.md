@@ -21,3 +21,5 @@ A soft light glass material, light effects that respond to touch and drag, notif
 ### Availability
 
 The page says the rollout starts in early November 2026, and that the schedule is an estimate that varies by region, carrier and model.
+
+My view: the figures come from the company's internal tests, and differences of a fraction of a second between two system versions need independent measurement.

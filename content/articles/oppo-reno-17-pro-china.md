@@ -45,3 +45,5 @@ The phone runs ColorOS 17 with features such as cloud interaction, AI writing, o
 ### My take
 
 The Reno 17 Pro is the phone OPPO should be taken more seriously for than the expensive Find series. A device with a small screen, a 7,250mAh battery and a 200MP camera from 4,199 yuan is a strong offer in a market where people complain that phones keep growing and getting dearer.
+
+The question is the global price. The Chinese figure means little in the Arab region, where phones arrive with taxes, shipping and a different exchange rate. If the device lands close to upper-tier prices, it loses its first advantage.

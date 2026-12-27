@@ -47,3 +47,5 @@ On the other hand, the OnePlus 12R, Nord 5 and Nord CE5 are updated in mid-Decem
 ### My take
 
 The value of this schedule is not in the dates but in the message: three brands under one company now share one system and one schedule, which saves the company significant development cost but makes the three phones similar in experience. Whoever buys a Realme or a OnePlus knows today that they are getting an interface very close to OPPO's.
+
+I wish the company would publish dates for each region instead of one global schedule. Someone with a phone in Damascus or Beirut cannot tell from this schedule whether their region is meant, and that ambiguity repeats every month.
