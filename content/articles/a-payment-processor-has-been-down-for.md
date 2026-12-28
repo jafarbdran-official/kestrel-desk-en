@@ -7,6 +7,8 @@ summary: "CSG Forte, a US billing and payment processing provider, has been part
 cover: "/assets/covers/a-payment-processor-has-been-down-for.webp"
 tags: ["Tech News"]
 ---
+CSG Forte, a US billing and payment processing provider, has been partly out of service for about a week after a cyberattack, disrupting credit card transactions, electronic bank transfers and online bill payments for property managers, utilities, telecoms companies and local authorities, and pushing rent, property tax, water and power payments past their due dates in Christmas week.
+
 In an update posted at 8.45pm Eastern on Wednesday, the company said it expected to "continue bringing customers back online through this week and over the holiday weekend". It has announced no date for full restoration. Problems on its platform were first reported a week earlier.
 
 The damage does not stay with the company. Online property tax payments were still unavailable in Huntington, North Hempstead and Riverhead on New York's Long Island. Henderson County in North Carolina restored online tax payments while its automated telephone payment line and in-person card terminals stayed down. DISH reported problems with its billing systems through a third-party supplier and told customers to pay by phone.
