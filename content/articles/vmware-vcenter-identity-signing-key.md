@@ -1,0 +1,28 @@
+---
+title: "A stolen identity-signing key: why upgrading VMware is not enough after the vCenter flaw was exploited"
+date: "2026-12-16"
+category: "Vulnerabilities"
+slug: "vmware-vcenter-identity-signing-key"
+summary: "On 15 December, the US Cybersecurity and Infrastructure Security Agency added CVE-2026-123903 to its catalogue of vulnerabilities known to be exploited, according to The Register, an authentication bypass in VMware's directory service inside vCenter that the vendor rated 9.8 out of ten."
+cover: "/assets/covers/vmware-vcenter-identity-signing-key.webp"
+tags: ["Tech News", "Vulnerabilities"]
+---
+On 15 December, the US Cybersecurity and Infrastructure Security Agency added CVE-2026-123903 to its catalogue of vulnerabilities known to be exploited, according to The Register, an authentication bypass in VMware's directory service inside vCenter that the vendor rated 9.8 out of ten. The site reported that an unknown party described as an "AI-assisted criminal", and possibly others, exploited it to hijack the single sign-on directory and steal a private key used to sign SAML tokens. It added that Broadcom disclosed the flaw before Thanksgiving alongside three other critical vulnerabilities and urged customers to upgrade to a fixed version.
+
+This incident differs from most of what was published this month, because what was stolen is neither data nor a password but a signing key. That key is what makes the identity system trust sign-in tokens: every token carries a signature, and the system verifies it with the matching public key. Whoever holds the private key can mint tokens that are technically valid for any user, with no password and no second factor, and with nothing odd appearing in the logs, because the system sees no intruder, only a valid signature.
+
+The technical condition that makes this possible is that vCenter is not one server but the management centre of the whole virtual estate, holding the identity directory that links the platform to other services. Breaching it therefore does not mean breaching virtual machines alone; it means the ability to issue an identity accepted by systems that trust that directory. The next step is usually moving to whatever that identity can reach, from secret stores to administrative consoles.
+
+The group that thinks itself safe is the first in danger: those who patched the server and assumed the matter closed. The upgrade closes the flaw, but it does not invalidate the stolen key or the tokens minted with it. The right step after patching is therefore not a reboot but reissuing the key and revoking the old trust, and reviewing everything issued between exploitation and patching. That is heavy work, so it is usually deferred, and that is precisely why the adversary persists after the door is shut.
+
+Another layer of risk concerns the virtual estate itself. Whoever can issue an identity to the platform can create machines, reach secret stores and alter backup policies. That means the effect does not stay in the present but reaches what will be restored later: a backup altered before the incident can bring the adversary back after they are evicted, which is the point most response reports miss.
+
+The decision for an organisation comes in four parts. The first is an inventory: which vCenter instances exist, which are exposed, and which serve user identity. The second is revocation: rotating signing keys and trust certificates and re-enrolling the systems that depend on them, rather than settling for the upgrade. The third is a log review for tokens issued at unusual times or for inactive users, because that is the trace left by whoever holds the key. The fourth is separation: the identity directory should not sit on the same platform that manages the machines, because combining administration and identity in one point makes breaching it a breach of everything.
+
+A common misreading of vendor advisories appears here. The advisory says "update to a fixed version", and the reader understands that the update ends the problem, because that is what updates normally do. But when what was stolen is a key, the update closes the route, not the effect, and the organisation is left to ask who got in between exploitation and patching, with what identity, and what they reached.
+
+The severity rating deserves a pause. A 9.8 means exploitation needs no account and no user interaction, which explains why it reached the catalogue quickly. But the score says nothing about the effect after patching, and that is the effect that matters to an organisation: a stolen key means a capacity for impersonation that lasts as long as the key is valid. An organisation that tells its board "we patched the flaw" has not told the board the whole story.
+
+What is not known should be said: the targets have not been disclosed, nor how many systems had tokens minted for them, nor whether data left the secret stores, nor who is responsible. What is established is that a flaw rated 9.8 was exploited, that what was taken was a signing key rather than a password, that the required response goes beyond patching to rebuilding trust, and that this is the difference between an incident closed by a deployment and one that stays open after being declared closed. Without an inventory of keys and certificates, nobody can say the incident is over.
+
+Read more: Two flaws in self-hosted Jira let attackers read files without signing in, exploitation attempts are under way and 332 servers are exposed · Microsoft issues an emergency patch for a new IIS flaw exploited in the wild, two days after its monthly patch · Fortinet warns of a critical FortiManager flaw exploited in the wild, and CISA sets a 13 December deadline

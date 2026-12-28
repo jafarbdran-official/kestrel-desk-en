@@ -1,0 +1,30 @@
+---
+title: "Omaha and Douglas County: one network for two governments, and a ransom demanded after nine days of silence"
+date: "2026-12-23"
+category: "Tech News"
+slug: "omaha-and-douglas-county-one-network"
+summary: "Officials in the city of Omaha and Douglas County in the US state of Nebraska said on the evening of Tuesday 22 December that the attack on their shared information technology network was a ransomware attack, that data was stolen, and that a ransom was demanded, according to a press release reported by the Nebraska Examiner and WOWT the same day."
+cover: "/assets/covers/omaha-and-douglas-county-one-network.webp"
+tags: ["Tech News"]
+---
+Officials in the city of Omaha and Douglas County in the US state of Nebraska said on the evening of Tuesday 22 December that the attack on their shared information technology network was a ransomware attack, that data was stolen, and that a ransom was demanded, according to a press release reported by the Nebraska Examiner and WOWT the same day. The attack had begun on Saturday 13 December, which means the confirmation came nine days after services stopped, and after authorities had described the incident in its first days only as a "cyberattack".
+
+The technical precondition that made the incident possible is the sharing itself. The city and the county do not run two networks but one, managed by a joint body called DOTComm, and its chief information officer Derek Kruse confirmed that the attackers entered through it using a critical flaw in a Microsoft framework known as NemesIIS, according to the Nebraska Examiner. When the network is one, the door is one: whoever enters from the county side reaches the city's systems, and whoever disables a shared server stops two services at once.
+
+The group that deserves a pause is the one that believes its size protects it. Cities and counties are not small targets, but they usually run on limited technology budgets with a single team serving dozens of systems, while holding data no private company holds: civil records, citations, benefits, employee files, court data. The attack here was not a sophisticated intrusion written for this target; it was the exploitation of a known flaw that spread in recent weeks across more than 80 federal, state and local government bodies, according to what Kruse said and the Nebraska Examiner reported.
+
+The timeline is what deserves a slow read. On 13 December services stopped. In the following days officials spoke of a "cyberattack" and of tiered restoration. On 22 December came the confirmation: data was stolen, a ransom was demanded, a criminal investigation was under way with the FBI, and necessary disclosures would follow the forensic analysis. The size of the ransom was not disclosed, and when WOWT asked whether the city had paid, the only answer was that "it's all under investigation".
+
+The decision for residents of the city and the county does not wait for the official statement. A statement that "data was stolen" means anyone who deals with these two governments should assume their name, number or file may now be somewhere else, and should expect a message or a call that uses real details to ask for something. The rule here is the same in every incident of this kind: nothing is confirmed through a link in a message, only by calling the number published on the authority's own site.
+
+The second decision belongs to the administration, and it is harder than the first. The question facing an official is not "how do we restore services" but "in what order do we restore them". The statement says services will resume in a tiered fashion, according to WOWT, and that order is itself a security decision: restoring the payment system first means restoring a system that holds card data, and restoring human resources first means restoring employee files. The right order starts with what carries no sensitive data and ends with what does, once its integrity has been checked.
+
+A third question usually goes unanswered: who owns the decision to pay? A ransom is a political decision above all, because its cost comes out of public money, its result is not guaranteed, and the body that pays becomes a known target next time. In this incident, whether anything was paid has not been announced, and that in itself is information that should be stated plainly rather than left to speculation.
+
+The wider context makes the incident part of a wave rather than an isolated case. The same flaw Kruse said the attackers used has appeared in recent weeks in incidents hitting multiple government bodies, and in the United States Postal Service incident in which the service said on 22 December that it had suffered a cyber incident that was contained. That convergence in date and source means agencies that have not patched yet are not in theoretical danger but in present danger.
+
+What should stay in mind is that a delay in confirming is not necessarily misleading. A criminal investigation imposes limits on what can be said, and forensic analysis needs time to establish what actually left. But delay has a cost too: every day before people know their data may be exposed is a day they cannot change a password, watch an account, or be wary of a phishing message that carries their correct name.
+
+What remains unknown should be said: the size of the ransom, whether anything was paid, how much data left and of what kinds, whether it included Social Security numbers, health data or financial data, and when each system returns. What is established is that the attack began on 13 December, that authorities confirmed on 22 December it was ransomware and that data was stolen, that the investigation runs with the FBI, and that the city's hotline was opened for questions.
+
+Read more: An American city closes its offices after an attack: what it means when a public service is suspended before the scale of the breach is known · Wockhardt announces a ransomware attack and says nothing: how a market is told about an incident without details · The invoices stop before production does: how a ransomware attack on Switzerland halted document exchange for thousands of companies

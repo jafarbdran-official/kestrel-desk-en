@@ -1,0 +1,30 @@
+---
+title: "Your face is not a password: what the leak of skin images from Japan's Kose means"
+date: "2026-12-16"
+category: "Tech News"
+slug: "kose-skin-images-biometric-leak"
+summary: "On 15 December, Japanese cosmetics company Kose said its online skin care counselling service had been accessed without authorisation and that images of a number of users' faces had leaked, according to The Straits Times and Anadolu Agency."
+cover: "/assets/covers/kose-skin-images-biometric-leak.webp"
+tags: ["Tech News"]
+---
+On 15 December, Japanese cosmetics company Kose said its online skin care counselling service had been accessed without authorisation and that images of a number of users' faces had leaked, according to The Straits Times and Anadolu Agency. The paper reported that the incident affected about 5,700 customer records including email addresses, names, phone numbers and addresses, and that about 2,958 people had facial images leaked. Nikkei reported that the records also included skin analysis results.
+
+The story is small in number and large in kind, because what leaked here is not something that can be changed. Someone whose email leaked changes a password; someone whose card leaked cancels it; someone whose facial image leaked has no action that brings it back. That is the difference to grasp before any talk of "personal data": an image is not a field in a database but a permanent identifier usable years later, for impersonation, for targeting, or for building a file on a skin condition its owner never shared with anyone.
+
+The technical condition that made this leak possible is the nature of the service. Online skin care counselling is not a shop; it is a service that needs the user to send a clear photograph of their face, answer questions about their skin and receive an analysis. That means the system collects high-resolution images and health data of a kind, which an ordinary retailer neither needs nor asks for. When such a service is built as a marketing add-on to an e-commerce site, it often does not get the level of protection data of this kind deserves.
+
+A question concerns who builds these services. A skin consultation service is usually built as a small web application bolted onto an existing e-commerce platform and contracted to an outside provider. That means the brand may not know exactly where the images are stored, who can reach them, or how long they are kept, while the brand is the party customers and the regulator will question. This recurs in every digital service added quickly because a competitor added one.
+
+The people exposed are not every customer of the company but those who used the consultation and sent their photograph. That is a narrower and more sensitive group: people with a question about their skin, some of whom may have a condition they do not want known. The correct classification of this data is not "customer data" but "health data with an image", and that classification changes the legal obligations in Europe and Japan alike.
+
+There is a difference between an ordinary leaked photograph and one taken for analysis. An image sent for consultation is captured at a particular angle and in particular light, because it is required for skin analysis, and it may be accompanied by questions about the skin's medical history. That makes it closer to a photographed medical file than to a casual picture, and makes its value to someone seeking impersonation or leverage higher than that of an image posted on a social network, because its context says its owner was looking for treatment.
+
+The decision for the company is not about the notice but about the design of the service. The first is that images are stored separately from the customer database and deleted once the purpose ends rather than kept for the record. The second is that access is limited to a small number of staff and fully logged. The third is that facial features are masked in any automated analysis that does not need the full image. The fourth is to accept that a beauty service collecting photographs is in fact a health service, and that treating it as a marketing campaign is the root of the problem.
+
+The disclosure deserves a pause. The company announced the incident and specified the data types and record counts, which is better than silence. But the question that matters to someone who sent a photograph is not the number but what can happen to the image now: whether it was sold, published, or used to train analysis systems. Those questions are not answered by a statement but by a written commitment about the fate of the files after the incident.
+
+What a user should do is limited but useful. The first is to stop sending further images to any service that does not explain how it stores them and when it deletes them. The second is to treat any message mentioning a skin analysis or a consultation result as suspicious, because whoever read the file knows there is a record. The third is to know that the image alone may be enough to build a convincing message, and that denying it after a leak is impossible, which is reason enough not to send it to a service that does not truly need it.
+
+What is not known should be said: the company has not disclosed how the service was reached or how long access lasted, whether the images were copied or offered for sale, or whether the analysis data was tied to names. What is established is that a beauty service collected facial images and skin data, that about three thousand images leaked, and that the broader lesson is that the worst thing to lose is what cannot be changed, and that any service asking for a photograph of your face should be treated as one holding a medical record.
+
+Read more: Twenty-five thousand customers and an outside email company: how a small leak in Lithuania becomes a test of customers' trust in their bank · When the plan of your house leaks: the Yamada Denki data shows a renovation estimate is not a financial paper but a security map · Korea's Lotte On: data of 7.14 million members leaked, including shared-entrance passwords and customs clearance codes

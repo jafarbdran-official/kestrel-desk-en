@@ -1,0 +1,34 @@
+---
+title: "ServiceNow: escaping the sandbox means the company's platform becomes a server for whoever asks"
+date: "2026-12-19"
+category: "Tech News"
+slug: "servicenow-escaping-sandbox-means"
+summary: "Update, 24 December 2026: CISA added CVE-2026-138442 to its Known Exploited Vulnerabilities catalog on 22 December, ordering federal civilian agencies to patch by 25 December and to carry out forensic triage, according to SecurityWeek."
+cover: "/assets/covers/servicenow-escaping-sandbox-means.webp"
+tags: ["Tech News"]
+---
+Update, 24 December 2026: CISA added CVE-2026-138442 to its Known Exploited Vulnerabilities catalog on 22 December, ordering federal civilian agencies to patch by 25 December and to carry out forensic triage, according to SecurityWeek. ServiceNow says the affected releases are Zurich, Australia and Brazil, with Yokohama named in the CVE record, that it updated the instances it hosts, and that it notified affected customers directly.
+
+On 17 December, ServiceNow issued three vulnerability advisories for its AI Platform, one of them scored 9.3 out of 10, and said it had "detected limited exploitation" before remediation and that customers identified as affected were notified directly, according to the CVE record the company published as the numbering authority and to The Hacker News the following day. The flaw is tracked as CVE-2026-138442, its technical classification is a sandbox escape, and it means an unauthenticated user can bypass the sandbox restrictions and execute code on an affected instance.
+
+The technical condition that made this possible deserves to be understood before anything else. Low-code platforms work on one principle: the customer writes small scripts inside the platform to customise a workflow or a calculation, and the platform runs them in an isolated environment so that the script cannot reach what does not belong to it. The sandbox is not an extra feature; it is the condition that makes it possible to let thousands of customers write code on the same infrastructure.
+
+The flaw's classification at MITRE shows where the defect came from: "use of externally-controlled input to select classes or code", meaning unsafe reflection. The problem is not in the code that was written but in the path the input travels before the system decides which class to load. Whoever controls that choice can ask for something that was never intended to be loaded, and when that happens inside an environment assumed to be isolated, the question becomes: isolated from what?
+
+The practical answer to that question is what makes the flaw dangerous. The instance is not a separate application; it is the place where support tickets, approval workflows, employee data and sometimes integrations holding other systems' keys are stored. The sandbox separates "a script belonging to the customer" from "the customer's own data", and when it is escaped, no separation remains.
+
+The company said it released the update to instances it hosts, provided it to partners and to customers who run their own instances, and urged the latter to apply the update or upgrade to a patched release. Here the practical difference between two kinds of customer appears: the hosted customer received the patch without doing anything, and the self-hosted customer received nothing but a notice. The group that assumes "the vendor handles security" is the second group here, and it is the one that should read the table rather than the headline.
+
+The three advisories were not about one flaw, and that also deserves attention. Alongside the critical one, the company patched an access-control flaw scored 6.9 that in some circumstances allows creating, modifying or deleting instance data beyond what was intended, and a cross-site scripting flaw scored 8.7 that allows script content to execute in the browser of another user visiting an affected page. The second is the more dangerous in practical use after the first, because it acts on the user rather than the server: an employee opens a link and becomes a session.
+
+The company did not say when exploitation began, how many organisations were hit, or whether the attempts succeeded. That gap is not a journalistic detail in an incident of this kind, because the customer reading "limited exploitation" does not know whether they are inside the "limited". The same formulation, "a limited number", recurred in other incidents this week, and it protects the vendor more than it helps the customer.
+
+The decision a customer needs comes down to four steps. First, know which kind of instance you run, hosted or self-managed, then verify the patch number rather than the date of the last update. Second, and most important, assume that any platform allowing customer code has at some point been touched, and that patching closes the path without erasing the trace, so hunt for tasks, scripts or users nobody recognises. Third, rotate the keys the platform holds to other systems, because escaping the sandbox means reaching what the platform knows. Fourth, review who is allowed to write code in the platform at all, because every author is a source of input.
+
+There is a lesson about scoring. A 9.3 here is calculated under version four of the scoring system and is not directly comparable to the version three scores published in most advisories, which is why some readers assume the number is below a classic 10. The point is that the number is an indicator, not a verdict: a flaw that allows unauthenticated code execution on a platform holding company data is at the top of the range whatever number is printed.
+
+The group that thinks it is safe is the organisation that does not treat its platform as a "critical system" but as a workflow tool. A platform holding tickets, approvals and employee data is in fact the company's operations record, and many organisations leave it out of emergency patching because it is not "the server". The incident says the attacker does not care about your internal classification.
+
+What remains unknown should be said: how many instances were affected, whether data left, and who exploited the flaw. What is established is that a large company patched a sandbox escape in a platform that carries its customers' code, said exploitation was limited before remediation, and left customers who manage their own instances with nothing more than a notice. That is enough for every customer to start with an inventory: which instance do I run, who patches it, and when did I last check.
+
+Read more: A SAML flaw inside a Palo Alto firewall: when the device guarding the network becomes the way into it · An "internal" API with no password: how the internal tag became a substitute for a security control · An infected backup is not a backup: what Korea's filing revealed about the LG attack

@@ -1,0 +1,32 @@
+---
+title: "Google splits Advanced Protection into separate switches: what changes on Android, and who will not get it"
+date: "2026-12-18"
+category: "Tech News"
+slug: "google-splits-advanced-protection-into"
+summary: "On 1 December Google published details of a new Android protection package that includes a change to the design of Advanced Protection itself and an expansion of scam defences. The news is not about a single feature but about an idea: that strong protection does not fit everyone on the same switch."
+cover: "/assets/covers/google-splits-advanced-protection-into.webp"
+tags: ["Tech News"]
+---
+On 1 December Google published details of a new Android protection package that includes a change to the design of Advanced Protection itself and an expansion of scam defences. The news is not about a single feature but about an idea: that strong protection does not fit everyone on the same switch. Google said Advanced Protection used to work as one toggle turning on a set of protections across Chrome, Google Messages, Phone by Google and Play Protect, and that it is now adding what it calls expert features that users can enable individually on top of the basic set.
+
+Three features moved into the expert category: intrusion logging, USB protection, and turning off Wi-Fi auto-reconnect. Google added a pause control that disables Advanced Protection for three hours before it switches itself back on. It announced Android Enterprise support for Advanced Protection, so organisations can turn the package on by policy for managed devices, with expert features excluded from that support for now. And it said these features are rolling out to Android 17 devices that receive the December quarterly platform release.
+
+On the second track, Google expanded scam protections, including fake call detection aimed at stopping impersonation over the phone, and cited an evaluation by Leviathan Security. The company says scammers are improving their tools with AI, and that built-in protection is the layer that reaches the user before any app does.
+
+One switch protects everyone at a minimum, which is good for people who do not want to think about it. It is bad for people who need more. A journalist writing about corruption, an activist documenting abuses, an employee carrying sensitive files, a traveller whose phone is examined at a border: none of them needs "good protection", they need precise control. Expert features are an admission of that difference.
+
+Take USB protection. When a phone is locked, the port can still transfer data in many configurations, and commercial forensics tools use exactly that to pull content. Blocking data over the port turns the phone from a device that can be drained into a block that cannot be read without the passcode. Intrusion logging gives the user a record of what happened on the device: when someone tried to open it, and what occurred. In an incident, the log is the difference between "I think someone got in" and "I know when". Turning off Wi-Fi auto-reconnect stops the phone from joining a network it has known before, a well-known tracking gap: a fake network carrying the name of an old one is enough to draw the phone in.
+
+The pause deserves argument. It exists because strong protection is inconvenient: an app that works does not want to be blocked, and a connection needs permission. Giving the user three hours looks like a reasonable compromise. The problem is that the three-hour window is known, and anyone who knows it exists knows it is the best time to attack. Protection that can be switched off with one control inside the app is not full protection, and it is certainly not protection against someone holding the phone.
+
+The most important line in the announcement is close to the last: the features are rolling out to Android 17 devices that receive the December quarterly platform release. That means the new protection reaches a small slice of the world's devices, because Android 17 is recent and because the quarterly release does not reach every device running Android 17 in the first place. In many markets, including most of the Arab region, the dominant devices are mid-priced phones that receive updates late or never, and many stay on an older version for years.
+
+Here is the paradox: a security feature that does not reach the device is not a security feature. The company announces a capability, and the user in another market reads about it and does not find it. Anyone who wants protection in these markets cannot rely on the phone maker's promise, but on other things: buying a device from a line with a known update policy, turning on the basic protection where it exists, not postponing system updates, and installing apps from one source.
+
+### Fake call detection: a promise that needs testing
+
+Fake call detection is among the most important things Google announced this month, because impersonation over the phone is the kind of fraud that reaches ordinary people most often, and because AI-generated voices have made impersonation cheap. But the feature needs three answers before anyone relies on it: does it work in Arabic and its dialects, or does it support a few languages first? Does it warn the user or block the call? And does it run on the device or need the cloud, which decides whether it works on weak networks or in a country the service does not cover. Google did not publish language and coverage details in the announcement, and those details decide whether a family in Damascus, Cairo or Casablanca will actually benefit.
+
+Four practical things: find out which Android version the phone runs and whether the device is in line for quarterly updates at all; turn on Advanced Protection where it is available in the country; switch off automatic reconnection to old networks by hand where the feature is not available; and save the bank's number and the emergency number in the phone so the user calls them, rather than being called by someone claiming to be them. Built-in protection helps, but the decision that stops fraud is still the user's: no verification code read over the phone, and no details given on a call the user did not start.
+
+Read more: Device-code phishing: 468 rogue devices across 305 organisations in Microsoft 365 · December update for Googlebook devices: 48 changes, including network folder sharing · Not a server breached but a relationship: how Russian intelligence tries to take a Finnish official's Signal account

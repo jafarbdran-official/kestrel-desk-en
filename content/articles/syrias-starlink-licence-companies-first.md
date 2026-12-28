@@ -1,0 +1,32 @@
+---
+title: "Syria's Starlink licence: companies first, individuals after a year, and 30 days for accounts registered abroad"
+date: "2026-12-22"
+category: "Tech News"
+slug: "syrias-starlink-licence-companies-first"
+summary: "Syria's Communications and Postal Regulatory Authority signed a licence on Tuesday 15 December allowing SpaceX to provide Starlink satellite internet across all Syrian territory by land, sea and air, according to a statement from the Ministry of Communications and Technology carried by the SANA agency and covered by Enab Baladi the same day."
+cover: "/assets/covers/syrias-starlink-licence-companies-first.webp"
+tags: ["Tech News"]
+---
+Syria's Communications and Postal Regulatory Authority signed a licence on Tuesday 15 December allowing SpaceX to provide Starlink satellite internet across all Syrian territory by land, sea and air, according to a statement from the Ministry of Communications and Technology carried by the SANA agency and covered by Enab Baladi the same day. The ministry said new subscriptions in the first phase would be available "to institutions, companies and holders of commercial or professional registrations exclusively", that this phase is meant to begin about three months after the licence is received, and that home internet for individuals is "under study" after one year from licensing.
+
+The idea worth pausing on is that this licence does not create a service; it regulates a reality that already exists. According to the ministry's statement, the licence aims for now at "regulating an existing reality by subjecting the service currently in use to Syrian law", at meeting needs the current networks do not cover, especially at work and production sites far from terrestrial networks, and at giving institutions whose work stops when the internet fails a backup connection. The dishes already on rooftops are the subject of the licence, not its result.
+
+The technical condition that matters to the user is identity verification. The licence obliges the company to verify subscriber identity "to preserve community safety", and requires regularising existing users by registering their data in a KYC identity system, per the statement. For accounts registered outside Syria, the ministry said the subscriber must wait for Starlink's notification at commercial launch, has 30 days from that notification to move the account to Syria and confirm identity, and that service is suspended if registration is not completed in time.
+
+The group that thinks it is safe is whoever bought a dish on the black market and registered it under a false name or under someone outside the country. That account does not turn automatically into a Syrian subscription, and whoever fails to register in the window loses the service, not just pays a fine. The practical question for that person is: whose name is the account in now, do I hold anything from that person proving the dish is mine, and who pays for the subscription after registration, because moving an account needs documents, not a password.
+
+The second group is the reseller: someone who buys a subscription and distributes it to a neighbourhood or a building. The licence prohibits a subscriber from reselling the service to others through the receiver and says service is blocked on any receiver used for that violation, per the statement. The small-distributor model that spread in recent years therefore becomes a violation after commercial launch, and the block falls on the device, not only the account.
+
+The first decision a company owner or holder of a commercial registration needs is to read the first phase as it is: an institutional subscription, not a home one. Anyone wanting a backup connection for a factory or an office in a remote area can start preparing now: a valid commercial registration, an address, and equipment from an approved distributor. The employee who wants faster internet at home stays on terrestrial networks for at least another year, according to the statement.
+
+The second decision belongs to whoever holds an account registered abroad: prepare the documents now and follow the launch notice rather than waiting for a message from a friend, because the window is only 30 days. The third belongs to new buyers: buy approved equipment through an approved distributor, because a dish running on an unregistered account may have its device blocked, and because the price on the informal market carries no guarantee.
+
+Several clauses deserve reading because they concern the user rather than the company: publishing prices and subscription terms clearly in Arabic, adopting announced complaint procedures, the authority hearing objections to bills, and its monitoring of service quality and outages, per the statement. Those clauses mean the subscriber has a body to complain to other than the company, which is practical for anyone used to complaints about internet service reaching nobody.
+
+The fourth decision concerns anyone thinking about their organisation's security: treat a Starlink link as any external internet connection needing policy, not as a magic fix. The licence obliges the company to verify subscriber identity, which protects the subscriber's identity but not the organisation's network from a device attached to it. A good backup link becomes a risk when it becomes an entrance that never passes the firewall.
+
+What the statement does not say matters too: the licence value, its fees and commercial terms were not disclosed, nor was a commercial launch date or the end-user subscription price, as Syria Business Insider noted. Those details decide whether the service is a practical option for a mid-sized company or a luxury for a few.
+
+What remains unknown should be said: how many users there are now, how the authority will verify devices sold outside approved distributors, and whether individuals will be allowed home subscriptions after the first year as the statement suggests. What is established is that the licence was signed on 15 December for all Syrian territory, that the first phase is for institutions and registration holders only, and that accounts registered abroad have 30 days from the launch notice.
+
+Read more: شركة أم واحدة وثلاث علامات ورسالة واحدة: ما يعنيه اختراق «سي دي إس» لمتاجر «ذا رينج» و«ويلكو» و«هوم بيس» · رسالة ودّية أولاً وكلمة مرور بعدها: كيف تبني «تي إيه 393» علاقة مع هدف خليجي قبل أن تسرقه · اثنتان وعشرون ثغرة في يوم واحد: ماذا يعني أن يمتلئ كتالوج الاستغلال الفعلي بثغرات عمرها أربع سنوات

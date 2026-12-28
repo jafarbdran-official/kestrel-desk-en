@@ -1,0 +1,26 @@
+---
+title: "Fidelity: only four fields were stolen, and they are exactly what a fraudster needs for the first call"
+date: "2026-12-23"
+category: "Tech News"
+slug: "fidelity-only-four-fields-were-stolen"
+summary: "Fidelity International told its customers on the morning of Wednesday 23 December that an unauthorised third party had obtained personal data belonging to some customers of its UK personal investing business, according to reporting by The Guardian and The Independent the same day. The fields the third party obtained are four: name, email address, date of birth and postcode."
+cover: "/assets/covers/fidelity-only-four-fields-were-stolen.webp"
+tags: ["Tech News"]
+---
+The technical precondition that made the incident possible is not a breach of the money system but a breach of a platform the company uses to email customers. The company said the third party reached the data through a platform it uses to email customers, that it removed the unauthorised access immediately, that the platform is separate from the platforms on which accounts and investments are run, and that customers' money and investments are "safe and secure". That distinction is accurate from the company's side, but it does not make the incident small from the customer's side.
+
+The group that thinks it is affected and is not deserves clarifying first, because rushing to reassure and rushing to alarm are both wrong. The incident concerns customers of the UK personal investing business, meaning accounts such as ISAs, SIPPs and general investment accounts, according to The Independent. Customers of workplace investing, meaning pensions tied to employers, and of the adviser platform were not affected, according to the company. The firm has 1.7 million UK customers, but that number is not the number affected, because the unit hit is one part of the British operation, and the real figure is smaller.
+
+The second group that should read the story seriously is the one that says "no passwords and no card data, so no risk". The four stolen fields are not random: name, date of birth and postcode are exactly what is asked in any telephone verification, and the email address is the channel through which a "confirmation" message carrying a link is sent. What leaked is therefore the first verification kit, not account data, and that is the difference between a theft closed by a new password and a theft used in a phone call.
+
+The decision for the company, which it has begun to carry out, must be clear in its wording rather than its intention. The usual guidance, "be wary of suspicious messages", does not help a customer who does not know what a real Fidelity message looks like. The alternative is one specific sentence: the firm will never ask for your password or a verification code by phone or email, and anyone who calls asking for either should be hung up on and the customer should call the number printed on the statement or in the app. That sentence must reach people by email and in the app at once, not in a frequently asked questions page.
+
+The decision for the customer is simpler: do not complete any verification conversation that began with a request from the other side. Start the call yourself on a number you already know, and do not use a number that arrived in a message. Use the firm's app if you have it, because an app cannot be impersonated by a link. And if you are a personal investing customer and no notice has arrived, ask the company before assuming you are outside the list, because notices go to the very email address that may be old or sitting in a spam folder.
+
+Something explains why incidents like this recur at financial service providers: customer data sits in more than one system, and more than one system needs a name, an email and a date of birth to work. The email platform needs the name and address to send, and needs the date of birth and postcode sometimes to segment an audience or to comply. A system that "does not touch money" thus accumulates data sufficient to impersonate the firm to the customer himself.
+
+The context makes the incident part of a wave that hit several British institutions in the same period, as The Independent described it. The practical meaning of that order is that a customer receiving a message "from a financial institution" in this period should assume their name and date of birth may be known to the sender, and should verify the channel rather than the content.
+
+What remains unknown should be said: the number of customers affected, when the breach happened and how long it lasted, who the third party is, whether the UK regulators were notified, and whether credit monitoring will be offered. What is established is that the stolen fields are four, that the affected unit is UK personal investing, that workplace pensions and the adviser platform were not affected, and that the company says money and investments are safe and the access has been removed.
+
+Read more: 200,000 Coop customers in Sweden: the personal identity number left through a third party · 7.4 million records at Goldwin: the weak point was the bridge, not the storefront · Belgium: 600,000 tax records taken, and the key was the national register number itself

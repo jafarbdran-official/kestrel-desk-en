@@ -1,0 +1,28 @@
+---
+title: "Twenty-two flaws in a single day: what it means when the exploited-vulnerability catalogue fills with flaws four years old"
+date: "2026-12-16"
+category: "Vulnerabilities"
+slug: "twenty-two-flaws-in-single-day-what-it"
+summary: "On 16 December, the US Cybersecurity and Infrastructure Security Agency announced it had added 22 vulnerabilities to its catalogue of vulnerabilities known to be exploited, \"based on evidence of active exploitation\", according to the notice on its site."
+cover: "/assets/covers/twenty-two-flaws-in-single-day-what-it.webp"
+tags: ["Tech News", "Vulnerabilities"]
+---
+On 16 December, the US Cybersecurity and Infrastructure Security Agency announced it had added 22 vulnerabilities to its catalogue of vulnerabilities known to be exploited, "based on evidence of active exploitation", according to the notice on its site. The list itself deserves reading: a flaw in Zyxel firewalls from 2022, two in Apple products from the same year, one in Apache Tomcat from 2023, one in Chromium from 2024, one in Apache HTTP Server from the same year, one in Grafana, one in Argo CD, one in Liferay, alongside newer flaws including one in ONLYOFFICE exploited as a zero-day.
+
+This announcement differs from last week's advisories, not only in number but in composition. Earlier lists carried flaws published within days, and the question was whether to patch tonight. This one carries flaws that are years old, some in products every network engineer knows, and still the catalogue says they are being exploited in 2026. That means systems are still running old versions, that whoever exploits them knows it, and that the fix was never technically complicated.
+
+The technical condition that makes an old flaw exploitable today is simple and uncomfortable: software that is not updated stays as it is, and a vulnerability does not expire with time. It stays open until someone closes it. Firewalls and edge devices are the most exposed to this forgetting, because they are untouched while they work, because upgrading them needs a maintenance window, and because nobody holds a complete list of them. When a flaw from 2022 enters the catalogue in 2026, the message is not that there is a new attack but that there are forgotten assets.
+
+The group that thinks itself safe is the first in danger: the organisation that says it uses no old products. The list does not describe strange products but Apache, Tomcat, firewalls and deployment tools, components present in almost every environment, usually at its edges rather than its centre: an old gateway to an internal service, a test instance never deleted, a branch device nobody visits. Those edges are what never appear in an inventory built from memory.
+
+A note on the product mix. The list holds a firewall, a web server, a deployment tool, an analytics platform, an office suite and a content management platform. That mix is not random: they are all components sitting on the boundary between the network and the world, or used to administer entire environments. Exploiting them gives an attacker not a foothold in one machine but a place at a point everyone passes through, which explains why they stay in the catalogue years after disclosure.
+
+A governance question can be added. The catalogue is a tool to bind US federal agencies, but it has in practice become a global reference, because companies and institutions elsewhere use it as a signal of what is exploited. That creates an odd situation: an internal document of one authority becomes a standard for bodies that do not answer to it, and is read as if it were binding. An organisation in another country may then be judged against a standard it never agreed to, and that argument has not started yet.
+
+The decision for an organisation is not only about patching, because the agency itself added a more important condition: agencies must check whether an attacker compromised the system before the patch was applied, according to the notice's description of the binding operational directive for federal agencies. That condition is the difference between an organisation that closes the door and one that closes the door and searches the house. A flaw exploited for weeks does not vanish with an upgrade, and whoever came in may have left something that survives it.
+
+The capacity side deserves a pause, because 22 flaws in one day is not only a security event but an operational one. Each flaw needs its assets identified, the update tested, a window scheduled and documentation written. Doing that 22 times in a day is possible only for an organisation with an accurate inventory and automated deployment. One working with manual spreadsheets will simply not finish, and its priorities will be set by the loudest voice rather than actual exposure.
+
+What the notice does not say should be said: no actor is named for any of these exploitations, there are no victim figures, and there is no explanation for why this number arrived in one day. What is established is that 22 flaws were added, that some are years old, that the agency asks its agencies to hunt for signs of compromise before patching, and that the question deciding whether this is a passing story is not the count but how many systems will still be unpatched a week from now. That is why the practical question after this day is not which flaws to patch but who holds the complete list of their assets.
+
+Read more: Twelve flaws in five days and nine three-day deadlines: what the US agency’s calendar is actually measuring · Microsoft fixes more than 1,300 flaws in the last Patch Tuesday of 2026, with two exploited bugs · A stolen identity-signing key: why upgrading VMware is not enough after the vCenter flaw was exploited

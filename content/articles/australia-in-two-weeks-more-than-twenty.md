@@ -1,0 +1,28 @@
+---
+title: "Australia in two weeks: more than twenty companies and two government departments breached, and the data of tens of millions of customers offered for sale"
+date: "2026-12-12"
+category: "Tech News"
+slug: "australia-in-two-weeks-more-than-twenty"
+summary: "In two weeks Australia has suffered the widest wave of breaches in its digital history, hitting more than twenty companies and two government departments and exposing personal data belonging to tens of millions of people."
+cover: "/assets/covers/australia-in-two-weeks-more-than-twenty.webp"
+tags: ["Tech News"]
+---
+In two weeks Australia has suffered the widest wave of breaches in its digital history, hitting more than twenty companies and two government departments and exposing personal data belonging to tens of millions of people. A tally compiled by The Guardian and published on 11 December lists Woolworths, Big W, Endeavour Group, which owns Dan Murphy's and BWS, Australia Post, Bunnings, the National Australia Bank, the Monash IVF fertility group, 4WD Supacentre, Boost Juice, TFE Hotels, Crown Resorts, McPherson's, Regis, Estia, PetSure, Cabrini, Megaport, DoorDash, Chemist Warehouse, the federal attorney-general's department and the Queensland justice department.
+
+The run began on 4 December, when Woolworths said intruders had hacked its customer database and that the personal details of up to 14 million Australian customers, including Everyday Rewards members, may have been exposed. Group chief executive Amanda Bardwell told reporters the technology team had identified "some unusual activity" in its systems. Woolworths was not the first to disclose: liquor retailer Dan Murphy's, food delivery service DoorDash and the Monash IVF group had reported earlier incidents.
+
+Monash IVF told the Australian Stock Exchange there had been "material unauthorised access" to personal information on 1 and 2 December, including health and treatment details, Medicare numbers and bank accounts. That is the most dangerous category on the list, because leaking fertility treatment details cannot be fixed by changing a password, and can be used for blackmail or discrimination for decades.
+
+On 7 December, records said to contain the emails and phone numbers of millions of Woolworths customers were uploaded to the dark web, with the poster seeking between 100,000 and 200,000 US dollars for the stolen information. A Woolworths spokesperson said the company had "identified that a sample of data claimed to relate to our customers has been published online" and that the data had not been verified. The next day Woolworths shut down its online shopping services after a second attack, a detail that matters: the first breach was not an isolated event but the start of a sequence.
+
+Australia Post said the same day that the personal details of 5 million customers and 335,000 current and former employees had been affected in a separate incident, including names, addresses and email addresses. At Woolworths the damage went beyond the website: internal systems were hit, from CCTV and product labelling to distribution and the temperature recording of hot chickens. Those small details explain why breaches cost more than they appear to from outside: the company loses not only data but the ability to run its business as usual.
+
+On 10 December Wesfarmers, Bunnings' parent company, told the exchange that 70,000 customer and supplier records had been accessed in a cybersecurity incident. The Queensland government confirmed a malicious actor may have obtained information after an incident targeting the state justice department, without details on the amount or type of data. Outdoor equipment retailer 4WD Supacentre said cybercriminals may have captured some customers' payment details between 30 November and 9 December, and that it had replaced its shopping website after learning of the incident on Monday.
+
+Also on 10 December, major financial firms were summoned to an emergency briefing with the Australian Signals Directorate. The federal government urged people to protect themselves in a new era of "constant" breaches, a phrase worth pausing on: the authorities are no longer describing exceptional incidents but a permanent condition.
+
+The list also includes aged care providers Regis and Estia, health facilities such as Cabrini, a pet insurer such as PetSure, a cloud services provider such as Megaport, and large retail chains such as Chemist Warehouse. What these sectors share is that they hold sensitive data and do not consider themselves worth a cyber war. That is precisely what makes them easy targets: security budgets smaller than a bank's, and data no less valuable.
+
+For an Arab reader the useful lesson in this wave is accumulation, not the count. Each company above held part of a picture: an address, a phone number, a date of birth, a health insurance number, the last four digits of a card. Anyone who assembles those pieces from several breaches can build a convincing impersonation of the victim in front of a bank or a telecoms company without breaking into anything himself. That is why two-step verification, changing a password after every notice, and watching bank accounts are practical measures rather than general advice.
+
+A note on the numbers: newspapers differ on how many organisations were affected, between "15 companies and one government department" in Thursday's count and "20 companies and two departments" in Friday's tally, and "18 companies" in SmartCompany's count. The gap exists because some incidents were announced while reports were being prepared and some companies have not confirmed the scale. The figures above are those reported by The Guardian and by SmartCompany.

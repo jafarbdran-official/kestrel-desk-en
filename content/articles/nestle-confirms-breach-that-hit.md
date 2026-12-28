@@ -1,0 +1,30 @@
+---
+title: "Nestlé confirms a breach that hit employee, consumer and partner data, and two groups compete to claim it"
+date: "2026-12-12"
+category: "Tech News"
+slug: "nestle-confirms-breach-that-hit"
+summary: "Nestlé, the world's largest publicly traded food and beverage company, confirmed on Thursday 10 December that intruders had reached its systems and obtained information belonging to employees, consumers and business partners."
+cover: "/assets/covers/nestle-confirms-breach-that-hit.webp"
+tags: ["Tech News"]
+---
+Nestlé, the world's largest publicly traded food and beverage company, confirmed on Thursday 10 December that intruders had reached its systems and obtained information belonging to employees, consumers and business partners. The company said it had taken steps to contain the incident with the help of external cybersecurity experts who are also assisting the investigation and response, and that "our business operations and ability to serve our customers and consumers remain unaffected". It notified the relevant authorities and affected individuals, but did not disclose how many people were affected or how the hackers got in, did not attribute the attack to any group, and did not comment on any ransom demand.
+
+The incident became public on Monday 8 December, when the company said it was investigating a cybersecurity incident after two extortion groups, Emperador and The Cabal, claimed to have breached its systems. That is where the more interesting part begins: the two groups gave different accounts of the stolen data, and each appears consistent with the other.
+
+Emperador claimed to have stolen 51 gigabytes of data across 360,000 files, including corporate directory records, employee photographs, financial information and customer data, and said it had demanded an 80 million dollar ransom. The Cabal claimed to have obtained more than 987,000 records from Nestlé's Microsoft Entra ID directory, a cloud service companies use to manage employee accounts and control access to their systems. Those records, according to the group, include names, contact information, employment details, office locations and corporate account information.
+
+BleepingComputer verified that samples published by both groups contained matching employee and external guest account records, suggesting a common data source. The two accounts are therefore not necessarily contradictory: the groups may have taken from the same store, one may have sold the data to the other, or they may have cooperated and then fallen out over the split. In every case, two claimants do not double the damage to the company so much as complicate any negotiation and weaken trust in any promise to delete the data.
+
+Who is Emperador? According to a Symantec report published on 9 December, it is a relatively new ransomware operation, active since at least August, which had claimed more than 60 victims by the end of November. It runs a ransomware-as-a-service business, supplying other criminals with malicious software able to encrypt corporate files, delete backups and disable security protections on Windows and Linux systems. Among its tools is a piece of malware called SystemKiller, built to disable security software from at least 30 vendors, including Microsoft, CrowdStrike and Kaspersky, though it is unclear whether it was used in the Nestlé attack.
+
+Symantec noted that the ransomware is programmed to avoid encrypting systems configured for Russia, Ukraine and 10 other former Soviet countries, and assessed with low confidence that its developers may be based in Russia or elsewhere in the region. Emperador has also claimed responsibility for a recent attack on the Swiss construction materials giant Holcim, which confirmed in November that hackers had gained unauthorised access to some of its data and stolen information, without identifying the perpetrators or saying whether it had received a ransom demand.
+
+The Cabal is a little-known group focused on data theft and extortion. Earlier this month it claimed responsibility for a breach at the US food delivery company DoorDash, which said hackers had stolen customers' names, phone numbers and addresses during a November attack but had not reached full bank account details, payment card information or passwords.
+
+What deserves attention here? First, the attack targeted the identity layer, not only servers. Entra ID records are not ordinary files; they are the key that binds an employee to their mail, storage and applications. Anyone holding a complete directory of those records can plan highly convincing phishing months later, using managers' names, work email addresses and office locations.
+
+Second, the company did not publish a number of affected people. That is not an administrative detail: the figure determines who should worry, who should change their passwords, and who has a right to compensation. Nestlé said it would directly notify people it confirmed were affected, and advised consumers to be wary of any message asking for login credentials or payment information, and to avoid links and attachments from unknown senders. That advice, general as it is, is the only step available to someone who does not yet know whether they are on the list.
+
+Third, extortion no longer requires shutting a company down. Nothing in this incident mentions encrypted production systems or halted factories, yet stealing one identity directory is enough to create a crisis. That is the shift small and mid-sized companies should fear more than large ones: the value of data is not measured by the size of the company, but by the impersonation and fraud it enables later.
+
+Nestlé employs about 271,000 people, runs 335 factories in 75 countries, sells in 185 markets, and reported 2025 sales above 107 billion dollars and net profit of 10.9 billion dollars. Scale explains the attention, but not the breach; the problem at large companies is usually not a weak outer wall but a wide interior surface: thousands of accounts, hundreds of suppliers, and permissions accumulated through successive acquisitions.

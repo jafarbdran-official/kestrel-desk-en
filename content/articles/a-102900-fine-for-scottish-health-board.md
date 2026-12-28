@@ -1,0 +1,34 @@
+---
+title: "A £102,900 fine for a Scottish health board: the list that four terabytes paid for"
+date: "2026-12-19"
+category: "Tech News"
+slug: "a-102900-fine-for-scottish-health-board"
+summary: "On 16 December, the UK Information Commissioner's Office announced a fine of £102,900 on NHS Dumfries and Galloway in Scotland, after finding it had infringed Articles 5 and 32 of the UK data protection regime, according to the office's statement reported by Infosecurity Magazine the following day and a BBC report on the 18th."
+cover: "/assets/covers/a-102900-fine-for-scottish-health-board.webp"
+tags: ["Tech News"]
+---
+On 16 December, the UK Information Commissioner's Office announced a fine of £102,900 on NHS Dumfries and Galloway in Scotland, after finding it had infringed Articles 5 and 32 of the UK data protection regime, according to the office's statement reported by Infosecurity Magazine the following day and a BBC report on the 18th. The office said the stolen data related to at least 474,741 people, nearly 80,000 of them deceased, and amounted to 4.7 terabytes.
+
+The story begins in February 2024, when the National Crime Agency told the board its network was under active compromise. According to the penalty notice cited by the magazine, the attacker established a VPN session from an external IP address using valid credentials for an account that "should not have been able to access the network". It then moved through the network, compromised multiple domain administrator accounts, deployed AnyDesk to browse drives, compressed and staged data, and exfiltrated it to a cloud storage account.
+
+The first phrase in that description is the key to the whole incident: valid credentials. There was no password cracked at that moment, no flaw exploited in an internet-facing system, but an existing account, a working password, and an access right that should not have existed. Every tool that detects malware would have seen something legitimate, and every firewall would have seen an allowed connection. Detection in that case does not come from a signature but from a question: why is this account reading all of this?
+
+The second incident came on 14 March, when the board detected an attempt to access and copy the Active Directory database, a technique known as NTDS dumping used to steal credentials and crack passwords later. The office judged it highly likely that the second attacker obtained privileged access from credentials stolen in the first incident, and exfiltrated the database to crack passwords offline. The attack was later linked to the INC Ransom group.
+
+The list the office published is the part worth reading as a checklist rather than a charge sheet. Passwords: the minimum length was five characters, against guidance of at least ten, with no list blocking common or leaked passwords, no warning to staff, and an inadequate lockout period. Multi-factor authentication: not in place for remote access or privileged accounts. Privileges: least privilege was not implemented, and staff held access rights beyond their roles. Monitoring: no system capable of identifying unusual access patterns, credential misuse or large transfers, with automated alerting "limited or absent".
+
+These four items are not security innovations but four known and relatively cheap measures. The important observation is that their absence together turned one valid account into 4.7 terabytes. A five-character password makes the account guessable, missing multi-factor authentication makes the password sufficient on its own, broad privileges make a small account a large one, and missing monitoring makes all of it silent for more than seven days after an explicit warning from a government agency.
+
+The detection timeline deserves a pause because it describes a failure to read a warning. The National Crime Agency reported in February, yet activity continued for more than a week undetected, then recurred in March. Saying "monitoring was insufficient" sounds administrative, but its practical meaning is that the organisation was operating without senses: nothing on the network told anyone that an account was reading what it did not usually read.
+
+The fine itself deserves to be taken apart, because its number can be misread. According to the BBC, the seriousness of the infringements was rated at 70 percent, the starting point reached £490,000, then fell 30 percent in recognition of actions taken after the attack, fell further because a fine on a public body may cut budgets for essential services, and fell again for early settlement, producing a final figure of £102,900, paid in full.
+
+That means the fine measures not the harm but the body's ability to pay. A health board had its fine cut four times because its budget is limited, while it is the same body holding mental health, sexual health and genetic testing files for hundreds of thousands of people. This is a structural contradiction in European and British regulation: the fine is an instrument calibrated to financial capacity, while the harm is calibrated to people.
+
+The decision a health organisation's board needs is not technical but budgetary. The four items need funding, and ranking them needs a decision. First in line should be multi-factor authentication for remote access and privileged accounts, because it stops the worst scenario: a stolen password becomes worthless. Second is monitoring, because it is the only thing that detects the use of valid credentials. Third is reducing privileges, the hardest because it conflicts with staff convenience. Fourth is password policy, the cheapest and slowest to matter.
+
+There is a lesson about data that was not where it belonged. What was stolen was not only patient files but also data the board held on behalf of National Records of Scotland, covering births, deaths, marriages, civil partnerships, divorces and stillbirths. The body that is breached is not always the body that owns the data, and holding another organisation's data multiplies the responsibility without automatically multiplying the protection.
+
+What remains unknown should be said: the exact number of people affected, which the office said the board could not establish, the fate of the data published on the dark web, and whether further measures will be imposed. What is established is that one valid account without multi-factor authentication opened the door, that four known measures were absent, that the final penalty is a fraction of the harm, and that the lesson the office directed at health, education and local government is that these measures are not optional.
+
+Read more: 200,000 Coop customers in Sweden: the personal identity number left through a third party · Children's data on prepaid cards: the processor nobody will name · The password was captured while browsing: what Cdiscount's notice actually says

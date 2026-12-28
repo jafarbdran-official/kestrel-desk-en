@@ -1,0 +1,28 @@
+---
+title: "IIS2Bleed: a 7.5 that leaks a key letting an attacker sign as you"
+date: "2026-12-23"
+category: "Tech News"
+slug: "iis2bleed-75-that-leaks-key-letting"
+summary: "Microsoft updated its advisory on 16 December for a flaw in the HTTP.sys driver inside Windows, tracked as CVE-2026-145705 and known as IIS2Bleed, to say it had \"reliable evidence of exploitation\", after tagging it as an information disclosure issue in its 8 December updates, according to BleepingComputer and reporting by The Threat Desk and Lupovis."
+cover: "/assets/covers/iis2bleed-75-that-leaks-key-letting.webp"
+tags: ["Tech News"]
+---
+Microsoft updated its advisory on 16 December for a flaw in the HTTP.sys driver inside Windows, tracked as CVE-2026-145705 and known as IIS2Bleed, to say it had "reliable evidence of exploitation", after tagging it as an information disclosure issue in its 8 December updates, according to BleepingComputer and reporting by The Threat Desk and Lupovis. The US Cybersecurity and Infrastructure Security Agency added the flaw to its Known Exploited Vulnerabilities catalog and gave federal civilian agencies until 19 December, according to the same two sources.
+
+The technical precondition that makes a 7.5 worth this urgency deserves explaining. The flaw is an out-of-bounds read in the HTTP.sys driver, and it comes from a stale range count: when the driver receives a byte-range request it cannot satisfy, it drops the request but still builds the response with the original count, so the reply includes memory beyond the file buffer, according to The Threat Desk, citing researchers at HWG Sababa and Equixly who published details on 8 December. The defect is therefore not in permissions or a password but in a calculation that was not updated after a decision.
+
+What can leak explains the rating: ASP.NET machineKey encryption and validation keys, database connection strings, backup files, cached files and other users' page content, according to BleepingComputer. The stolen key is the real danger, because a machineKey is used to sign ViewState data, and whoever holds it can forge data the server accepts and run code on it, according to The Threat Desk. The path from "information disclosure" to code execution runs through a single key.
+
+The group that treated the matter as secondary is the group that read "7.5" and "information disclosure" and decided the upgrade could wait. The score measures the flaw's impact on the device, not the impact of what it leaks on everything that depends on that device. The flaw needs no login and is exploited with a remote request, which means an exposed server can be targeted without any account. That is why the federal deadline was three days, not a month.
+
+The second group that needs correcting is the one that says "our servers sit behind a content delivery network, so no problem". Lupovis described one operator sending five requests eight seconds apart at a single government website behind a content delivery network, from a home broadband address in Japan, and being stopped at the edge. It also described another operator bolting the exploit onto a mass NemesIIS operation and pointing it at a list of 60,488 servers by bare address, of which 21,335 are in Germany, 21,262 in France, 4,833 in Canada and 4,073 in Finland, with three hosting companies holding 78 per cent of the list. The lesson is that a content delivery network protects against an individual attempt, not against a list built from hosting ranges.
+
+One detail in Lupovis's numbers shows the economics of these attacks: the same operator ran the full exploit sequence against 556 servers with 32 threads and flagged 340 servers in 98.7 seconds. In the detailed records they hold, 11 servers leaked recognisable web.config text, two leaked a connection string and none leaked a machineKey. Those are the tool's own verdicts, not independent verification, as Lupovis says plainly.
+
+The defender's decision has four items. First, install the December updates on every IIS server, not only the "important" ones. Second, if patching is impossible, seriously consider temporarily disabling HTTP/2 and HTTP/3 in HTTP.sys, accepting that some services may break, according to The Threat Desk. Third, rotate machineKey values, connection strings and other secrets in the configuration of every server exposed before patching, because the patch stops the leak and does not undo what leaked. Fourth, hunt for forgery, meaning unexpected ViewState requests or unusual decryption errors, because whoever holds the key does not need to upload a file.
+
+The context makes the incident part of a wave against the same servers: IIS servers have been under heavy attack this month through the related NemesIIS flaw in .NET, tracked as CVE-2026-142748, which means whoever attacks these systems already holds tooling for them and adds the new flaw as an extra tool rather than a separate campaign, according to The Threat Desk and Lupovis.
+
+What remains unknown should be said: how many servers actually leaked a key, how many had a stolen key used for real forgery, who is behind the operators, and whether affected organisations will be disclosed. What is established is that the flaw was fixed on 8 December, that details were published the same day, that exploitation was observed on 11 December, that Microsoft confirmed reliable evidence on the 16th, and that the federal deadline was 19 December.
+
+Read more: NemesIIS: Windows servers compromised with a single request hours after the patch · Microsoft issues an emergency patch for a new IIS flaw exploited in the wild, two days after its monthly patch · Fortinet warns of a critical FortiManager flaw exploited in the wild, and CISA sets a 13 December deadline

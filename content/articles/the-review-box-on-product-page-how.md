@@ -1,0 +1,30 @@
+---
+title: "The review box on the product page: how Yotpo became a door to Casio's and IKEA's customers"
+date: "2026-12-23"
+category: "Tech News"
+slug: "the-review-box-on-product-page-how"
+summary: "Update, 24 December 2026: Norway's Coop said customer data from Obs and Obs BYGG was exposed through a breach at vendor Yotpo, including names, email addresses, order numbers, purchase dates and products bought, with no passwords or card details. Megaflis, which uses the same vendor, said Yotpo notified it on 10 December."
+cover: "/assets/covers/the-review-box-on-product-page-how.webp"
+tags: ["Tech News"]
+---
+Update, 24 December 2026: Norway's Coop said customer data from Obs and Obs BYGG was exposed through a breach at vendor Yotpo, including names, email addresses, order numbers, purchase dates and products bought, with no passwords or card details. Megaflis, which uses the same vendor, said Yotpo notified it on 10 December. NRK reported that about a million Coop customers were affected, and Norway's NSM raised the national cyber security level from moderate to high.
+
+Casio said on 23 December that an incident at an outside service provider, the Yotpo platform, exposed its customers' data, and that 1,350,867 records may be affected, according to reporting by BleepingComputer the same day. On the same day IKEA Canada told its customers that an incident had hit an outside provider managing ratings and reviews on its sites, and that the provider confirmed certain IKEA customer data had been accessed and downloaded from its systems without authorisation, according to CTV News.
+
+The technical precondition that joins the two cases is one small element nobody looks at: the ratings and reviews box on a product page. Yotpo is an e-commerce marketing platform that gives retailers tools to collect product reviews, manage loyalty programmes and drive customer engagement, according to BleepingComputer. When Casio or IKEA places that tool on a product page, the visitor types their name, email and review inside the provider's system rather than the store's, together with the order details that prove the review came from a real buyer.
+
+The group that thinks the matter concerns one store is the group that needs to read the list. BleepingComputer says the incident hit several companies worldwide, among them Kmart, Ledger the hardware cryptocurrency wallet maker, the clothing brand Bonds and the US bookstore chain Barnes & Noble. The right question is therefore not "do I deal with Casio" but "have I written a product review on any store that uses this tool", which is far wider than a customer list.
+
+The second group that needs correcting is the one that says "I write under a nickname, so nobody knows me". IKEA Canada says what may have been exposed concerns people who submitted a review in 2024 or earlier, and includes the name or nickname used when submitting the review, the email address, and order details associated with the product reviewed, according to CTV News. A nickname protects nothing when the email and the order details sit in the same record, because the message that follows does not need your real name, only your order number.
+
+What differed between the two companies is how much the tool kept, and that is the practical lesson. Casio says what may have been exposed is full names, email addresses and phone numbers of customers of its stores in Japan, the United States and the United Kingdom, and that it does not store card data and did not share it with Yotpo, according to BleepingComputer. IKEA says there is no indication that passwords or payment information were compromised, that the breach has been contained, and that it is working with the provider to establish the full extent, according to CTV News. Both are saying the same thing in two phrasings: what left is not the money, but what is used to reach it.
+
+The decision for a retailer begins with a question that never comes up in procurement meetings: which fields are sent to each tool embedded in a product page? A tool that needs an email to verify a review does not need a date of birth, and a tool that needs an order number to prove a purchase does not need a phone number. Reducing fields is not technical work but a contractual decision: it is written into the data processing agreement, tested after installation, and reviewed with every update to the tool.
+
+The second decision belongs to whoever owns the inventory. Most stores do not know how many outside tools run inside their pages, or which of them receives customer data. The practical check is one question: who receives the data when a customer presses "submit" on a review form? If the answer is "the provider" with no limit, the store is sharing its data into a system it does not run, while remaining the name that appears on the notice.
+
+The decision for the customer is limited but useful. First, if a notice has arrived from a store, read it to learn which fields left, not only to be reassured. Second, expect a phishing message carrying a correct order number and a correct product name, because the purpose of stealing order details is precisely to make the message look real. Third, do not complete anything through a link in a message claiming to be from a store; open the app or the site yourself.
+
+What remains unknown should be said: the number of customers actually affected, since Casio says it has 1,350,867 records that may be affected without fixing a number of people, and IKEA has announced no figure. It also remains unknown how the attackers entered Yotpo's systems, whether data from other retailers has yet to be disclosed, and whether providers will be held to faster notification duties in the contracts that follow.
+
+Read more: They ended the contract in October and the data arrived in November: the gap nobody checks when a vendor contract ends · An app closed years ago whose data still sits with a former vendor: Koufu's lesson that shutting a service is not deleting it · Bunnings and seventy thousand records: two incidents, two systems, one root cause

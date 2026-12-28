@@ -1,0 +1,34 @@
+---
+title: "The \"continue without accepting\" button that stops nothing: seven million euros against Fnac Darty"
+date: "2026-12-19"
+category: "Tech News"
+slug: "the-continue-without-accepting-button"
+summary: "On 22 October, the French data protection authority, the CNIL, imposed a seven million euro fine on Fnac Darty Participations et Services and Fnac Direct, six million on the former and one million on the latter, for breaching the rules on trackers in their mobile app, and published its decision on the 29th of the same month, according to the authority's statement and an analysis published by the IREDIC legal centre…"
+cover: "/assets/covers/the-continue-without-accepting-button.webp"
+tags: ["Tech News"]
+---
+On 22 October, the French data protection authority, the CNIL, imposed a seven million euro fine on Fnac Darty Participations et Services and Fnac Direct, six million on the former and one million on the latter, for breaching the rules on trackers in their mobile app, and published its decision on the 29th of the same month, according to the authority's statement and an analysis published by the IREDIC legal centre on 18 December.
+
+The facts described in the decision are simple and troubling at once. After a complaint from the None Of Your Business association, the authority inspected the mobile app in March 2024 and found that it used a tracker users had not consented to, that it collected browsing history, search history and purchase history to display product recommendations and to train its recommendation algorithm, and, more importantly, that requests were sent through an API to a third-party domain carrying an identifier the company had assigned to the user along with information about their activity, including the products they viewed.
+
+The sentence that defines the violation is that this happened "even after clicking continue without accepting". The app offered the user a choice, recorded that choice, and then acted as if it had never happened. That is more serious than having no choice at all, because the choice gives the user a sense of control that nothing corresponds to, and makes the data collection look consented to.
+
+The technical condition that allowed this is the separation between the interface and the request. The button lives in the presentation layer, the request leaves from another layer, and nothing forces the second to read the first's decision. When consent state is not stored in one place every component reads before sending a request, consent becomes a shape on the screen rather than a constraint in the system. That is what the authority described as disregarding the expressed choice.
+
+The authority rejected two defences. The first was that the companies considered the tracker a navigation aid necessary to the service; the authority answered that a tracker with several purposes cannot be exempt from consent unless none of its purposes requires it, and that "similar products" were mixed with other purposes in a single tracker. The second was that the legal framework was complex and the authority's recommendation on mobile apps was published in September 2024 while the inspection was in March 2024; the authority answered that its doctrine on trackers dates from 2013 and 2020, and that the infringement was not new.
+
+The companies added that they had cooperated with the authority and had ended the disputed tool on 19 and 20 December 2024, replacing it with a new one in January 2025. The authority did not accept that as grounds for exemption, saying compliance after a clear infringement does not erase the infringement, and that the companies had not shown the new tool collects consent where required. It therefore added an injunction with a penalty: the companies must demonstrate within one month of notification that the new tool respects consent, or pay 10,000 euros for each day of delay.
+
+The daily penalty is the part worth noting, because it changes the nature of the punishment. A fixed fine is paid and forgotten; a daily penalty makes failing to prove more expensive than fixing, and shifts the burden to the company: the authority does not have to prove the tool is bad, the company has to prove it is good.
+
+The decision also sits in a wider context worth stating, because reading it alone misleads. According to the analysis, the French authority issued 21 sanctions related to trackers in 2025, about a quarter of its total, meaning this is a steady area of enforcement rather than a single case. In October 2026 the Council of the European Union adopted a position keeping tracker rules within the ePrivacy directive, widening exemptions and introducing a four-month waiting period before any new request after a refusal. In November 2026 the Commission proposed a Digital Fairness Act that expressly bans misleading interfaces, which could bring consent banners under consumer law.
+
+That means what the French authority penalised in October is not an old rule being forgotten but a rule Europe is moving to tighten from another direction. The rule itself can be put in one sentence: refusal must be respected, not merely displayed.
+
+The decision a product manager at an app or website needs comes down to four steps. First, consent state must be a single value every component reads before sending a request, not a button on a screen. Second, test that state for real: have a tester press "refuse" and then watch network traffic, because the only honest test is what leaves the device. Third, do not mix several purposes in one tracker, because the mixing removes the exemption from all of them. Fourth, document the fix with evidence, because regulators ask for proof rather than a promise.
+
+The group that thinks it is safe is the app displaying a compliance-shaped consent banner: a clear accept button, a smaller refuse button, and long text. The decision says the shape is not what is measured but the behaviour after it. A banner that looks balanced with a tracker behind it reads worse than a bad banner, because it collects data while giving the impression of respect.
+
+What remains unknown should be said: whether the companies appealed, whether they proved within the set month that the new tool respects consent, and whether the daily penalty will be applied. What is established is that a tracker sent data to a third party after the user refused, that the authority rejected both the "necessary to the service" and the "complex framework" defences, that the penalty is seven million euros with a daily threat, and that the standard the authority will apply to others is what leaves the device after the refuse button is pressed.
+
+Read more: Google splits Advanced Protection into separate switches: what changes on Android and who will not get it · The password was captured while browsing: what Cdiscount's notice actually says · 200,000 Coop customers in Sweden: the personal identity number left through a third party

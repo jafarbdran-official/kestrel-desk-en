@@ -1,0 +1,32 @@
+---
+title: "The file upload feature was the door: the Montbell breach and four days between theft and discovery"
+date: "2026-12-19"
+category: "Tech News"
+slug: "the-file-upload-feature-was-door"
+summary: "On 8 December, the Japanese outdoor gear company Montbell announced that its website had suffered unauthorised access and that customer data had leaked, then corrected itself on the 11th, saying the theft happened twice: on 3 December, covering member data, and on 7 December, covering part of the card data, according to the company's statement and a summary by the Japanese site SOKUFU on 16 December."
+cover: "/assets/covers/the-file-upload-feature-was-door.webp"
+tags: ["Tech News"]
+---
+On 8 December, the Japanese outdoor gear company Montbell announced that its website had suffered unauthorised access and that customer data had leaked, then corrected itself on the 11th, saying the theft happened twice: on 3 December, covering member data, and on 7 December, covering part of the card data, according to the company's statement and a summary by the Japanese site SOKUFU on 16 December. The figure the company announced was about 4.39 million records, which after removing duplicates comes to about 3.12 million people.
+
+The cause the company disclosed is the part worth pausing on: a vulnerability in the site's file upload function. That function is not decoration; it is a necessity for a shop selling insurance, trip programmes and special orders, because the customer needs to send a document or a photo. But it is also the only place on the site where a visitor writes a file to the server's disk, which means the boundary between "content" and "code" becomes a matter of configuration rather than intent.
+
+The technical condition that makes this class of flaw recurrent is simple: the server must decide whether the uploaded file is an image or a document, where it is stored, and whether it can be executed. When the file is stored in a folder the server can execute from, or when an unexpected file type is accepted, uploading becomes execution. The company published no technical detail about the shape of the flaw, and that gap prevents others from knowing whether they are exposed.
+
+The timeline is the second chapter. According to the summary, the company detected the unauthorised access on 7 December, but the first theft was on the 3rd. Four days passed between the data leaving and its discovery, and the second theft happened on the day of discovery, meaning the attacker was still active while the company was beginning its investigation.
+
+The group that thinks it is outside the list matters most here. The statement says those affected are people who were Montbell Club members between 1 October 2015 and 3 December 2026, and anyone who submitted an application or procedure on the site. That includes people who applied through the furusato nozei portal, Japan's local tax donation system, where a donor submits personal details to receive gifts from rural towns. As a result, towns such as Happo and Oyama published warnings to their residents, although the data was not stolen from the towns' systems but from a private retailer.
+
+What leaked deserves detail because it determines the next kind of risk. According to the statement, it includes name, address, phone number, gender and date of birth, email address, customer number, login ID, points balance, and login passwords stored in a non-reversible form. For furusato nozei applicants it also includes the address on the resident registry. As for cards, the company says it stores neither the full number nor the security code, and that what leaked is the first two digits, the last three or four digits, and the expiry date.
+
+The point about passwords matters most in practice, because it concerns people the shop does not own. A password stored in non-reversible form cannot be read directly, but it can be guessed if weak, and it comes with an email address. Anyone reusing that password on email or another shop becomes the target of a chain that starts at an outdoor gear retailer and ends at a bank account.
+
+The company announced measures worth reading as an admission: two-factor authentication is now mandatory where it was optional, the minimum password length rose from eight characters to twelve, all users were logged out, anyone who saved a card must re-enter it, and a large part of the site remains suspended after the store and part of the account page reopened on 18 December. Every one of those measures could have existed before the incident, and their price is known.
+
+The decision an e-commerce manager needs comes down to five steps. First, inventory every function that accepts a file from a visitor, because those are the write points on the server. Second, ensure files are stored where nothing executes, and that accepted file types are set by a list rather than a general rule. Third, monitor what leaves the server, not only what enters it, because four million records leaving is not a silent event if anyone is watching. Fourth, make two-factor authentication mandatory before an incident rather than after. Fifth, publish a clear statement about the nature of the flaw once it is fixed, because hiding it leaves other shops in the same dark.
+
+There is a lesson about small towns. A donation portal belonging to a private retailer became a route to the data of a town's residents, and the town holds no contract with the retailer and does not know how it stores its data. This is a recurring pattern: a small public body uses a private platform to collect citizens' data, and ends up responsible for notification while unable to control anything.
+
+What remains unknown should be said: whether the leaked passwords were used, whether anyone established the precise cause of the flaw, and how many furusato nozei applicants were affected. What is established is that a file upload function was the entry point, that four days passed between theft and discovery, that measures which could have been in place before the incident became mandatory after it, and that the data of rural towns was held at a private retailer.
+
+Read more: 7.4 million records at Goldwin: the weak point was the bridge, not the storefront · 742,000 bookings on the attacker's server: Frontier's data left through an old door · Four million records from one payment interface: what Japan's Pizza Hut breach means when the data is larger than the notice

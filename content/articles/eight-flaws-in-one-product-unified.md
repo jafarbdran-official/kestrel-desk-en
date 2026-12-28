@@ -1,0 +1,32 @@
+---
+title: "Eight flaws in one product: the unified communications server has become an organised work site"
+date: "2026-12-19"
+category: "Vulnerabilities"
+slug: "eight-flaws-in-one-product-unified"
+summary: "On 18 December, the US Cybersecurity and Infrastructure Security Agency added ten vulnerabilities to its Known Exploited Vulnerabilities catalog, eight of them in a single product: Mitel's MiCollab, the unified communications server that provides voicemail, conferencing, directory services and integration with other systems, according to the agency's notice published the same day."
+cover: "/assets/covers/eight-flaws-in-one-product-unified.webp"
+tags: ["Tech News", "Vulnerabilities"]
+---
+On 18 December, the US Cybersecurity and Infrastructure Security Agency added ten vulnerabilities to its Known Exploited Vulnerabilities catalog, eight of them in a single product: Mitel's MiCollab, the unified communications server that provides voicemail, conferencing, directory services and integration with other systems, according to the agency's notice published the same day. The other two are in Acronis Backup for the cPanel environment.
+
+The distribution itself is the news. The eight are not similar flaws in one place but are spread across four components: the audio, web and video conferencing service, NuPoint unified messaging, the MiCollab Client Service, and the MiVoice Business Solution Virtual Instance. When eight flaws are added for one product in a single batch, the reasonable conclusion is not necessarily that the product is bad but that someone is working on it methodically: open a component, find a flaw, move to the next.
+
+The flaw that deserves a pause is not the repeated command injection but the hard-coded credentials. According to CISA's description, carried in a later summary, the conferencing service holds embedded service account credentials in the product itself, allowing an unauthenticated attacker to reach conferencing functionality, create and schedule conferences, and access conference metadata. That means patching alone may not be enough: credentials baked into the code exist in every copy of the product, so whoever learned them once knows them in every copy where they were not changed.
+
+The difference between patch and manage appears here in its clearest form. Command injection is closed by an update; embedded credentials are closed by an update plus rotation plus revocation, and rotation may not suffice if the account itself is built into the product. An organisation that patched on the day of the notice may be safe from the new exploitation and unsafe from the account an attacker learned a year ago.
+
+Another flaw deserves mention because it describes a design condition rather than a coding error: initialisation of a resource with an insecure default in the conferencing service, allowing an unauthenticated attacker to execute pre-staged malicious content. The product, with its default settings, accepts something it should have refused. Default settings are what most customers use, because they do not know another setting exists.
+
+The deadlines the agency set reveal the order of risk: federal agencies must complete the Mitel flaws by 21 December, three days after the notice, and the two Acronis flaws by 1 January. The difference between such deadlines is not arbitrary: the first covers flaws exploited remotely and without an account on a device at the edge, the second covers flaws that mostly need local privileges.
+
+The group that thinks it is far away is the organisation that treats a communications server as "a phone system" rather than "a data system". A product of this kind holds call records, voicemail, the employee directory and sometimes integrations with building access or a collaboration platform. It sits on the internet because employees connect to it from outside. By its function it is an edge device holding internal data.
+
+The decision a system administrator needs comes down to five steps. First, determine whether the product is actually in use and on which release, because many organisations inherited communications servers that IT does not know are still running. Second, patch before the 21st where possible, and if not, take the device off the internet or restrict it, because three days is usually not enough for a change cycle in a large organisation. Third, hunt for traces of the embedded account: conferences nobody scheduled, users nobody created, logins from unexpected addresses. Fourth, rotate every secret that passed through the device. Fifth, read the catalog as a signal about the product rather than the flaw, because eight flaws in one batch mean the examination must cover all four components rather than one.
+
+The Acronis part deserves a short pause, because it shows an important limit of the catalog. The plugin holding the two flaws runs inside a shared hosting environment, and its flaws raise local privilege. According to the Canadian Centre for Cyber Security's update the same day, affected releases are those before 1.9.3.1039. The problem is that such plugins are installed on servers where providers host dozens of sites, so a local flaw at one provider means a compromised site may reach its neighbours.
+
+The broader lesson is that the catalog is no longer a list of flaws but a map of products. Whoever reads it item by item sees ten lines; whoever reads it by product sees two messages: a communications server being searched methodically, and a backup plugin exploited from inside shared environments. Good response starts with the second, because it reduces the number of lines to read in the next batch.
+
+What remains unknown should be said: who is exploiting these flaws, whether they have been used in ransomware attacks, and how many devices are compromised in the region. What is established is that a major cyber agency saw evidence of exploitation of eight flaws in one product, that one of them is embedded credentials a patch alone will not fix, that the deadline is three days away, and that many organisations do not yet know this server is part of their network.
+
+Read more: Twenty-two flaws in a single day: what it means when the exploited-vulnerability catalogue fills with flaws four years old · Twelve flaws in five days and nine three-day deadlines: what the US agency calendar is actually measuring · The IIS2Bleed flaw: a memory read looks minor until an encryption key appears inside it · A flaw scored 10 in Cisco firewalls: the appliance guarding the door is the door

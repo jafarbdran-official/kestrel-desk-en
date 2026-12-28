@@ -1,0 +1,26 @@
+---
+title: "A leak at the shipping company, not the wallet: what the addresses of crypto holders mean"
+date: "2026-12-15"
+category: "Tech News"
+slug: "a-leak-at-shipping-company-not-wallet"
+summary: "On 14 December, Decrypt reported that hardware wallet maker Trezor disclosed another 114,133 customers affected by data leaks involving its shipping partner Skladon, and that among the leaked records are older orders dating back to 2021. DataDaily reported that the leak at the shipping company exposed another 114,133 customers, most of them from orders placed years ago."
+cover: "/assets/covers/a-leak-at-shipping-company-not-wallet.webp"
+tags: ["Tech News"]
+---
+The story looks small next to breaches counted in millions, but its kind is more dangerous than its size. A hardware wallet exists for one reason: to keep the key on a device that never touches the internet, so nobody can steal it remotely. That design is sound and it works. But it protects the key, not the owner, and not their address, and not the fact that they once bought a wallet. That last fact is what stayed in a shipping company's system, not in the manufacturer's.
+
+The technical condition that makes this possible is that order data does not die at delivery. A shipping company keeps the order record for legitimate reasons: returns, warranty, claims and accounting. The record needs a name, an address and sometimes a phone number, and it is kept for years because nobody decides to delete it. The result is that everyone who bought a wallet four years ago still sits in a third party's database, and may not know that third party exists.
+
+The people exposed are not everyone who holds crypto, but those who hold it themselves, and those are exactly the people who choose hardware wallets. That creates a kind of risk the usual security advice does not cover: not remote theft, not banking phishing, but someone who knows that a particular home contains a device worth asking for. Messages that arrive after a leak like this are not always "update your details". They may be a call, a visit, or a direct threat.
+
+Another layer of risk does not appear in the notices: email. The record at the shipping company usually holds the address used for the order, which may be one dedicated to that purpose. Once it leaks, it becomes easy to send a message that looks like it comes from the manufacturer to the address the customer already associates with buying, so the phishing is convincing not because it is clever but because it arrives through the right channel.
+
+The decision for the manufacturer is not about passwords but about what it hands to others. First, the data sent to the shipping company should be cut to what delivery needs, with the name separated from the order number where possible. Second, the contract should contain a deletion right: a fixed retention period, an obligation to delete afterwards, and proof of deletion. Third, the affected group must be told the real kind of risk rather than a generic line about "possible phishing", because a warning that does not mention physical risk does not help the people who need it.
+
+A note on disclosure is warranted, because this is the second or third leak involving the same company. A company whose incidents keep happening at its suppliers needs to explain not only what happened this time but why old data was still sitting with a supplier it no longer works with the same way. Repetition makes the question fair: is this a new incident, or is what surfaced now part of an old one whose scope was never fully bounded the first time.
+
+A question about the supplier itself can be added. A shipping company working for several clients becomes a shared database, and when it is breached it exposes not one client but several at once. That means the damage is not measured by the records of the company that announced the incident but by the number of companies whose data sat in the same system, and the question for any company shipping sensitive products is whether it knows how many other clients use that supplier, and whether they were all told.
+
+What a person should do is practical and limited. First, assume name and address are known to whoever read the file, and treat any contact mentioning their order or their device as unverified until proven otherwise. Second, review what links their address to the fact that they hold digital assets, such as a dedicated email or a pseudonym on orders. Third, know that technical protection of the key is no substitute for protecting information about it, and that the worst part of this kind of leak is not money but privacy.
+
+What is not known should be said: the company has not disclosed how the shipping company's data was reached, how long access lasted, whether the records were offered for sale, or how many distinct people sit behind the figure, since the number counts records rather than people and one person may hold several orders. What is established is that old order data stayed with a third party, that another 114,133 customers are in the same position, and that the chain of safety does not end at the device holding the key but at the last party that knows the address of the person holding it.
