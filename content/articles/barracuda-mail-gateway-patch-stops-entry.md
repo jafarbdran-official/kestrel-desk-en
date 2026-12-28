@@ -2,7 +2,7 @@
 title: "Barracuda closes a flaw in its mail gateway: the patch stops entry, not the intruder"
 date: "2026-12-19"
 category: "Vulnerabilities"
-slug: "blog-post_19"
+slug: "barracuda-mail-gateway-patch-stops-entry"
 summary: "On 18 December, Barracuda Networks announced a security update for its Email Security Gateway (ESG) appliance closing a vulnerability that has been exploited in real attacks, tracked as CVE-2026-151754 and reported by Mandiant, according to a report published by BleepingComputer. The company said an attacker needs neither an account nor prior privileges, executes commands in the operating system with the privileges of the web worker, and that the attack is low in complexity and targets a mail-log related endpoint in the web interface that does not check who is visiting."
 cover: "/assets/covers/blog-post_19.webp"
 ---
