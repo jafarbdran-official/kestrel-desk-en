@@ -1,6 +1,6 @@
 ---
 title: "Electrolux: a malicious script ran for three and a half months, and the company found it on Christmas Day"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Data Leaks"
 slug: "electrolux-australia-checkout-skimming"
 summary: "Swedish home appliance maker Electrolux said on Sunday 27 December that around 18,000 customers may be affected by a cyberattack that stole their data including credit card details from five of its Australian online stores, as Reuters reported and as the Australian Associated Press carried."

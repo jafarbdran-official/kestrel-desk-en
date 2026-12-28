@@ -1,6 +1,6 @@
 ---
 title: "Vodafone: what leaked is not a card but an account number and sort code, and that is the key to a different kind of fraud"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Data Leaks"
 slug: "vodafone-uk-bank-details-breach"
 summary: "Vodafone in Britain said on Sunday 27 December that an unauthorised party reached \"limited information\" about some of its customers in an attack the company detected on 22 December, that it took the affected systems offline immediately, and that fewer than 25,000 customers are affected, according to the Guardian, the Associated Press and BleepingComputer."

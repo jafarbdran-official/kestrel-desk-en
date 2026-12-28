@@ -1,6 +1,6 @@
 ---
 title: "South Korea: 80,000 users on two government job sites, and the flaw was an authentication bypass"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Data Leaks"
 slug: "korea-hrd-authentication-bypass"
 summary: "The Human Resources Development Service of Korea, an agency under the labour ministry, announced on 20 December that the data of 80,839 users of its National Competency Standards and Job Competency Bank websites had leaked after an external attack on the two sites."

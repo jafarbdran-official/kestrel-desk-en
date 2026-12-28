@@ -1,6 +1,6 @@
 ---
 title: "Jordan: a ransomware group claims 38GB from ATICO-Fakhreldin Group, and the company has said nothing"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Ransomware"
 slug: "atico-fakhreldin-interlock-jordan"
 summary: "The Interlock group announced on 23 December that it had breached Jordan's ATICO-Fakhreldin Group and taken more than 38 gigabytes of its data, and posted the claim on its own leak site. Two Jordanian outlets, Khaberni and Klyoum, carried the story on 26 December, described the target as a well-known Jordanian restaurant group, and quoted the tracking platform Ransomware.live as saying the group tried to negotiate…"

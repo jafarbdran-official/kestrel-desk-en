@@ -1,6 +1,6 @@
 ---
 title: "Qatar: an official note on privacy-enhancing technologies, and who decides what counts as an \"appropriate\" safeguard"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Privacy"
 slug: "qatar-ncsa-privacy-advisory"
 summary: "Qatar's National Cyber Security Agency has published a guidance note on privacy-enhancing technologies, prepared by its Personal Data Privacy Protection Department. The document carries the reference PDPPL-202605AN (A), version 0.1, dated September 2026, runs to 31 pages, is classified public, and is addressed to the entities covered by Law No. 13 of 2016 on the protection of personal data privacy."
