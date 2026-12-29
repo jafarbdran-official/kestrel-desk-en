@@ -22,7 +22,7 @@ The non-Arabic editions are machine-translated from the Arabic text and are not 
 
 When a published article is wrong, the article itself is corrected and the correction is noted at its foot with the date. Articles are not deleted or quietly rewritten. A material error gets a notice at the top.
 
-To report an error: <a href="/p/contact.html">contact us</a> with the article link and what is wrong.
+To report an error: [contact us](/p/contact.html) with the article link and what is wrong.
 
 <h2>Images</h2>
 

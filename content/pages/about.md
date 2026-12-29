@@ -12,4 +12,4 @@ He writes here about data breaches, vulnerabilities, ransomware, privacy policy 
 
 This is the English edition of his news site. It is translated from the Arabic original, which is the reference text. He is a member of the International Federation of Journalists (IFJ).
 
-For correspondence and corrections: <a href="/p/contact.html">contact</a>.
+For correspondence and corrections: [contact](/p/contact.html).
