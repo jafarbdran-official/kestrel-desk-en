@@ -1,20 +1,19 @@
 ---
 title: "Privacy Policy"
 slug: "privacy"
-dir: "rtl"
 summary: "Privacy Policy"
 ---
 
-هذا الموقع لا يجمع أي بيانات شخصية عن زواره.
+This site does not collect any personal data about its visitors.
 
-**ما لا نجمعه:** لا حسابات ولا تسجيل ولا تعليقات ولا نشرة بريدية. لا نستخدم Google Analytics ولا أي أداة تتبّع أو إعلانات، ولا نضع أي كوكي.
+**What we do not collect:** No accounts, no registration, no comments, no newsletter. We do not use Google Analytics or any tracking or advertising tool, and we set no cookies.
 
-**ما يُحفظ على جهازك:** الخيار الوحيد المحفوظ هو وضع القراءة (ليلي أو نهاري)، ويبقى في متصفحك ولا يصل إلينا.
+**What is stored on your device:** The only saved preference is reading mode (night or day); it stays in your browser and never reaches us.
 
-**الاستضافة:** الموقع مستضاف على GitHub Pages، والاستضافة تسجّل عناوين IP لأسباب أمنية وتشغيلية وفق سياساتها.
+**Hosting:** The site is hosted on GitHub Pages, and the hosting provider logs IP addresses for security and operational reasons under its own policies.
 
-**الخطوط والملفات:** جميع الخطوط والملفات تُحمَّل من الموقع نفسه، ولا يرسل الموقع أي طلب إلى خدمة خارجية عند تصفّحه.
+**Fonts and files:** All fonts and files are loaded from the site itself, and the site sends no request to any external service when you browse it.
 
-**البريد:** إذا راسلتنا على بريد الموقع، نحتفظ برسالتك للرد عليها فقط، ويمكنك طلب حذفها في أي وقت.
+**Email:** If you write to the site's email address, we keep your message only to reply to it, and you can ask us to delete it at any time.
 
-**للتواصل:** privacy@jafarbdran.com
+**Contact:** privacy@jafarbdran.com
