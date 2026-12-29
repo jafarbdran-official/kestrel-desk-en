@@ -15,7 +15,7 @@ summary: "Official correspondence addresses."
 
 <h2>Corrections</h2>
 
-Send the article link and what is wrong to <a href="mailto:contact@jafarbdran.com">contact@jafarbdran.com</a>; requests are handled under the [editorial policy](/p/editorial-policy.html).
+Send the article link and what is wrong to [contact@jafarbdran.com](mailto:contact@jafarbdran.com); requests are handled under the [editorial policy](/p/editorial-policy.html).
 
 <h2>Official site</h2>
 
