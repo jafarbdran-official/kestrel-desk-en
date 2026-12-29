@@ -1,0 +1,29 @@
+---
+title: "HaloPSA: an unauthenticated flaw in an MSP platform, and the danger sits with their clients, not with them"
+date: "2026-12-29"
+category: "Vulnerabilities"
+slug: "halopsa-halo2shell-msp-flaw"
+summary: "An independent security researcher, Sean Bales, published on 27 December at about 20:35 UTC a working exploit chain for HaloPSA, a professional services automation platform that managed service providers and internal IT teams use for ticketing, billing, service desk work and client communications.…"
+cover: "/assets/covers/halopsa-halo2shell-msp-flaw.webp"
+tags: ["HaloPSA", "unauthenticated flaw", "managed service providers", "credentials", "remote code execution", "patching"]
+---
+
+An independent security researcher, Sean Bales, published on 27 December at about 20:35 UTC a working exploit chain for HaloPSA, a professional services automation platform that managed service providers and internal IT teams use for ticketing, billing, service desk work and client communications. The chain, which researchers call Halo2Shell, needs no authentication at all and is rated 9.8 out of 10, and the vendor confirmed on 28 December that exploitation had in fact been observed on self-hosted instances that had not been updated, while the instances the company runs itself are all patched and show no sign of compromise.
+
+According to Bales, the chain gives an outside attacker admin API keys, resets the administrator password, and then reaches a shell at the highest privilege level in Windows by abusing a known system service. Huntress, a managed detection and response firm, published on 27 December that it allows creating an admin key, resetting an admin password and running programs on the server, and that it later saw limited exploitation attempts from three addresses making more than 220 requests, with the attackers requesting the administrator settings page nine times and being refused each time.
+
+It is worth adding that the same researcher published weeks earlier a flaw of the same family in another management tool used by service providers, which means the problem is not one product but a whole layer of tools that institutions trust because they are "internal".
+
+What makes this incident more important than an ordinary flaw is what the platform stores. It holds client data and billing details, and the credentials for the tools connected to it, among them mail and cloud file services, monitoring and device management systems, and payment systems. It can also send email to every client from a trusted address. So a single compromised server at a managed service provider can open a path for an attacker into client environments that have nothing to do with the flaw and do not know it exists.
+
+Which is where the common reading needs correcting: the target is not necessarily the party that is exposed. A service provider that protects other people's networks can itself be the weakest link, and its credentials are the key that opens its clients' doors. So the question "are we the target" is not useful here. The right question is: which provider uses this platform, and what credentials of ours did we put inside it.
+
+The decision a technology manager needs starts with an inventory, immediately. First: identify every self-hosted instance of the platform in the organisation or at any provider it works with, because the vendor's cloud instances patched themselves. Second: take an unpatched instance off internet access until it is updated, which is what the vendor explicitly advised. Third: assume every credential stored in the platform may have been exposed and change them, including mail accounts, admin panels and payment systems, because admin API keys are enough to read them. Fourth: search the logs for API keys created without explanation, for an admin password reset, and for attempts to reach the settings page, because those are the traces the detection firm named. Fifth: review outbound mail from the platform, because its ability to write to every client from a trusted address makes it an ideal phishing tool if it falls.
+
+There is an administrative lesson no less important than the technical one: the speed of the vendor's response. It shut its hosted platform on Sunday as a precaution, announced within hours that a fix was ready and validated, restored service the next day, and published the files for self-hosted customers. That is the right behaviour, but it does not help anyone who does not read the notices. Self-hosted instances are what stayed exposed, and they are what small and mid-sized organisations rely on, with no team watching advisories at the weekend.
+
+And we should say what the sources do not say clearly: there is no official number for how many servers are exposed, and no confirmation that everyone whose server was exploited is known. Huntress said it identified about 56 likely servers running its own agent and notified likely partners, which is a figure about its customers, not the world. Some tracking sites have published official CVE identifiers, while Huntress and The Hacker News say none has been assigned yet, and that difference matters because the official identifier is what a manager searches for in patch databases.
+
+The wider context that makes this part of a pattern: service management platforms, monitoring tools and device management tools have become a repeated target in recent months, because compromising them does not give an attacker one server but a key to an entire network of clients. Whoever sells security services should be the first to assume they are the target.
+
+The practical conclusion, for the provider and its client at the same time: the client should ask its provider one plain question, is your ticketing platform self-hosted, have you patched it, and what of our data do you keep in it. A provider who cannot answer quickly has not earned the assumption that it protected anything.
