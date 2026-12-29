@@ -10,7 +10,7 @@ This site is a news platform specialised in information security and privacy pro
 
 **Nature of the content:** The material published is news and awareness content. It is not binding security, legal or technical advice, and should not be relied on as a substitute for consulting a specialist in your case.
 
-**Accuracy and corrections:** We work to verify information before publishing it and we cite the original sources. When an error occurs we correct it in the article itself and note the correction. To report an error: jfrbdran@gmail.com.
+**Accuracy and corrections:** We work to verify information before publishing it and we cite the original sources. When an error occurs we correct it in the article itself and note the correction. To report an error: contact@jafarbdran.com.
 
 **External links:** The site contains links to other sites, and we are not responsible for their content or policies.
 
@@ -18,4 +18,4 @@ This site is a news platform specialised in information security and privacy pro
 
 **Amending the terms:** These terms may be updated when needed, and the version published here is the one in force.
 
-**Contact:** jfrbdran@gmail.com
+**Contact:** contact@jafarbdran.com

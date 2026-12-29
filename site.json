@@ -1,105 +1,106 @@
 {
- "lang": "en",
- "dir": "ltr",
- "name": "Jafar Bdran",
- "tagline": "TECHNOLOGY & CYBERSECURITY NEWS",
- "author": "Jafar Bdran",
- "origin": "https://en-news.jafarbdran.com",
- "desc": "Cybersecurity and technology news: breaches, vulnerabilities, data leaks and privacy, by journalist Jafar Bdran.",
- "nav": [
-  "Tech News",
-  "Data Leaks",
-  "Ransomware",
-  "Corporate Security",
-  "Privacy",
-  "Vulnerabilities",
-  "Devices"
- ],
- "sections": {
-  "Tech News": [
-   "tech-news",
-   "What is moving in technology: platforms, companies, and decisions that reach users."
+  "lang": "en",
+  "dir": "ltr",
+  "name": "Jafar Bdran",
+  "tagline": "TECHNOLOGY & CYBERSECURITY NEWS",
+  "author": "Jafar Bdran",
+  "origin": "https://en-news.jafarbdran.com",
+  "desc": "Cybersecurity and technology news: breaches, vulnerabilities, data leaks and privacy, by journalist Jafar Bdran.",
+  "nav": [
+    "Tech News",
+    "Data Leaks",
+    "Ransomware",
+    "Corporate Security",
+    "Privacy",
+    "Vulnerabilities",
+    "Devices"
   ],
-  "Data Leaks": [
-   "data-leaks",
-   "Breaches and leaks that touched people's data: what left, who disclosed it, and what is still unconfirmed."
+  "sections": {
+    "Tech News": [
+      "tech-news",
+      "What is moving in technology: platforms, companies, and decisions that reach users."
+    ],
+    "Data Leaks": [
+      "data-leaks",
+      "Breaches and leaks that touched people's data: what left, who disclosed it, and what is still unconfirmed."
+    ],
+    "Ransomware": [
+      "ransomware",
+      "Ransomware groups and their victims: who paid, who refused, and what an official statement really says."
+    ],
+    "Corporate Security": [
+      "corporate-security",
+      "Incidents that start at a single vendor and reach thousands of organisations."
+    ],
+    "Privacy": [
+      "privacy",
+      "What is collected about you, who may keep it, and how to reduce what leaves your hands."
+    ],
+    "Vulnerabilities": [
+      "vulnerabilities",
+      "Flaws and software bugs: severity, who was affected, and whether the fix actually arrived."
+    ],
+    "Devices": [
+      "devices",
+      "Phones, computers and accessories: launches, updates and reviews."
+    ],
+    "Articles": [
+      "articles",
+      "Longer analysis: the story behind the news."
+    ],
+    "Research": [
+      "research",
+      "Extended research and reports in cybersecurity and information."
+    ]
+  },
+  "t": {
+    "menu": "Menu",
+    "search_ph": "Search this site…",
+    "no_results": "No results",
+    "try_again": "Try another word",
+    "search_failed": "Search unavailable",
+    "lead": "Top stories",
+    "latest": "Latest",
+    "all": "All",
+    "rss": "RSS",
+    "home": "Home",
+    "related": "Related articles",
+    "share": "Share:",
+    "copy": "Copy link",
+    "copied": "Copied",
+    "read": "min read",
+    "items": "items",
+    "empty": "Nothing here yet. This section fills when its first article is published.",
+    "about": "About me",
+    "policy": "Editorial policy & corrections",
+    "contact": "Contact",
+    "rights": "All rights reserved",
+    "terms": "Terms and privacy policy on",
+    "main_site": "the main site",
+    "ifj": "Member of the International Federation of Journalists (IFJ)",
+    "nf_title": "Page not found",
+    "nf_text": "The page you are looking for does not exist, or its address changed.",
+    "nf_btn": "Go to the homepage",
+    "stub_chip": "Being migrated",
+    "stub_text": "This page keeps an address from the old site. The article will be rebuilt here when the full export arrives; the address and the publication date stay the same.",
+    "stub_link": "Read it now on the current site",
+    "logo_alt": "Jafar Bdran logo",
+    "mode": "Switch between day and night",
+    "search": "Search"
+  },
+  "months": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
   ],
-  "Ransomware": [
-   "ransomware",
-   "Ransomware groups and their victims: who paid, who refused, and what an official statement really says."
-  ],
-  "Corporate Security": [
-   "corporate-security",
-   "Incidents that start at a single vendor and reach thousands of organisations."
-  ],
-  "Privacy": [
-   "privacy",
-   "What is collected about you, who may keep it, and how to reduce what leaves your hands."
-  ],
-  "Vulnerabilities": [
-   "vulnerabilities",
-   "Flaws and software bugs: severity, who was affected, and whether the fix actually arrived."
-  ],
-  "Devices": [
-   "devices",
-   "Phones, computers and accessories: launches, updates and reviews."
-  ],
-  "Articles": [
-   "articles",
-   "Longer analysis: the story behind the news."
-  ],
-  "Research": [
-   "research",
-   "Extended research and reports in cybersecurity and information."
-  ]
- },
- "t": {
-  "menu": "Menu",
-  "search_ph": "Search this site…",
-  "no_results": "No results",
-  "try_again": "Try another word",
-  "search_failed": "Search unavailable",
-  "lead": "Top stories",
-  "latest": "Latest",
-  "all": "All",
-  "rss": "RSS",
-  "home": "Home",
-  "related": "Related articles",
-  "share": "Share:",
-  "copy": "Copy link",
-  "copied": "Copied",
-  "read": "min read",
-  "items": "items",
-  "empty": "Nothing here yet. This section fills when its first article is published.",
-  "about": "About",
-  "policy": "Editorial policy & corrections",
-  "contact": "Contact",
-  "rights": "All rights reserved",
-  "terms": "Terms and privacy policy on",
-  "main_site": "the main site",
-  "ifj": "Member of the International Federation of Journalists (IFJ)",
-  "nf_title": "Page not found",
-  "nf_text": "The page you are looking for does not exist, or its address changed.",
-  "nf_btn": "Go to the homepage",
-  "stub_chip": "Being migrated",
-  "stub_text": "This page keeps an address from the old site. The article will be rebuilt here when the full export arrives; the address and the publication date stay the same.",
-  "stub_link": "Read it now on the current site",
-  "logo_alt": "Jafar Bdran logo",
-  "mode": "Switch between day and night",
-  "search": "Search"
- },
- "months": [
-  "January",
-  "February",
-  "March",
-  "April",
-  "May",
-  "June",
-  "July",
-  "August",
-  "September",
-  "October",
-  "November",
-  "December"
- ]
+  "person_desc": "I am Jafar Bdran, a security researcher and journalist working in cybersecurity and digital media."
 }
