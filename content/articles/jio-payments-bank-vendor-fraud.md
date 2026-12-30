@@ -1,0 +1,25 @@
+---
+title: "India: 17 minutes and 3.63 crore rupees out of a payments bank's agent network"
+date: "2026-12-30T12:30:58+03:00"
+category: "أمن الشركات"
+slug: "jio-payments-bank-vendor-fraud"
+summary: "Jio Financial Services said on Wednesday 30 December in a filing to the stock exchanges that a cyber incident had hit a vendor system used by its subsidiary Jio Payments Bank, that the affected system was shut down within 32 minutes of detection on 19 December, that forensic inve"
+cover: "/assets/covers/jio-payments-bank-vendor-fraud.webp"
+tags: ["India", "Jio Payments Bank", "business correspondents", "instant payments", "fraud", "vendors", "disclosure"]
+---
+
+Jio Financial Services said on Wednesday 30 December in a filing to the stock exchanges that a cyber incident had hit a vendor system used by its subsidiary Jio Payments Bank, that the affected system was shut down within 32 minutes of detection on 19 December, that forensic investigation, root cause analysis and remediation are complete, that the matter was reported to CERT-In and CSITE-RBI, and that there is no material impact on the company's operations. The filing answered a stock exchange query on 29 December that followed a press report.
+
+The report that prompted the query carries a figure and a clock: 3.63 crore rupees, about $400,000, left the platform in 17 minutes, between 2.48pm and 3.05pm on 19 December. The company has not confirmed that amount, and the difference should stay clear: the incident, the shutdown and the reporting are confirmed; the sum comes from reporting based on a police complaint.
+
+The party hit was not the bank's app or a customer account but a technology vendor called EpikInDiFi Software and Solutions, tied to transactions on the Business Correspondent network, the agents who take cash deposits, handle withdrawals and earn commissions on the bank's behalf where branches do not reach. According to the reports, the bank had given those agents virtual accounts, and the vendor's computer system was connected to the bank's network to manage transactions, so money moved from the virtual accounts to beneficiary accounts over the Immediate Payment Service. The bank's fraud risk department flagged the activity, the matter reached the cyber police in Navi Mumbai, about 68 lakh rupees were frozen in suspected beneficiary accounts, and reports traced some primary accounts to Baramulla in Jammu and Kashmir and to Rajasthan.
+
+The technical precondition here is not a flaw in a central banking system but in the boundary between the bank and its vendor. An agent network needs a direct connection to the bank's systems to record deposits, withdrawals and commissions, and that connection makes the vendor part of the money path rather than a mere software supplier. When a computer at a small company is wired into a bank network, protecting that computer becomes part of protecting the bank, whether or not a contract says so.
+
+The gap between 17 minutes and 32 minutes is the heart of the story. The money left in seventeen; the system was shut in thirty-two. Detection lagged the start of the transfers, and the shutdown came after the first wave had completed. In instant payment systems this kind of incident leaves no time for a meeting: either an automated rule stops the transfer, or the money is gone.
+
+Who is actually exposed? The agent who puts cash into a virtual account to serve customers that day, because their balance moves first. Then the bank, because agent and network trust is its real asset. Then the customer standing at the counter who wants a withdrawal and finds nothing behind it. And the party that believes it is out of scope is any institution that says the vendor "is responsible for its own security": a contract moves legal liability, not technical risk.
+
+The decision for a financial institution has five items. First, separate agent and vendor networks from the internal banking network, so a vendor machine reaches one defined interface and nothing else, with the least privilege possible. Second, automated velocity caps per agent and per time window, so the second batch stops before it starts rather than being reviewed after the wave. Third, out-of-band verification on any jump in behaviour, by phone or a human confirmation, not an automated message. Fourth, treat virtual accounts as a sensitive point in themselves, because pooling large sums in intermediate accounts makes them a profitable target. Fifth, train agents so that any request to change settings or credentials goes through a known channel, because a vendor-side attack usually starts from an account or device at the other end.
+
+One governance question remains, and it matters most to non-specialists: the incident happened on 19 December, and the disclosure to the exchange came on the 30th, after a press report and a query. That is not necessarily concealment, since disclosure standards turn on materiality, but it raises a fair question in every market: who decides an incident is not material, by what standard, and when do counterparties get to know?
