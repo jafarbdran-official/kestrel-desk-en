@@ -1,12 +1,24 @@
 ---
 title: "Google admits Gemini 4 code was stolen from its lab: what left, and what the company has not said"
 date: "2026-12-30"
+updated: "2026-12-30T10:50:00+03:00"
 category: "Corporate Security"
 slug: "google-gemini-4-code-theft-sec-disclosure"
 summary: "A filing with the US Securities and Exchange Commission says an attacker exploited a flaw involving an employee credential and entered a standalone cloud testing environment between 24 and 25 December, taking copies of code from two publicly available Gemini models. Google says customer and user data was not touched, and has not disclosed how much code was taken or who was behind it."
 cover: "/assets/covers/google-gemini-4-code-theft-sec-disclosure.webp"
 tags: ["Google", "Gemini 4", "breach", "employee credential", "SEC", "artificial intelligence", "source code theft", "Alphabet"]
 ---
+Update, 30 December 2026:
+
+Google said on Tuesday 29 December that an intruder obtained copies of the code behind two of its newest artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon, after a breach of a separate cloud testing environment on 24 and 25 December. The BBC reported the disclosure, and Agence France-Presse carried details from the company blog written by Heather Adkins, vice president of security engineering, and Chris Betz, chief information security officer at Google Cloud.
+
+The statement says the attacker exploited a vulnerability involving an employee credential, such as a password, to reach the environment where the models are tested, that security teams cut off the access, and that there are no signs of tampering with any model or unauthorised access to customer, user or training data. It adds that Google is working with the FBI to identify the attacker, and that the incident was part of "a number of attempts" to access, distil or steal the code of its models and those of other AI firms.
+
+The most important sentence is the one the statement does not contain: the company did not say whether model weights were also copied. The difference is fundamental, because code is the blueprint of the factory while weights are the factory itself, the knowledge the model acquired in training. AFP quoted a former British security official saying access to the weights would allow guardrails to be stripped out, a capability the world has not seen. It also quoted Sella Nevo, a former Google employee and founding director of the RAND centre for AI and security, saying the incident is serious and that the uncertainty over the weights and over who is behind it is what makes it worse.
+
+The technical precondition was not a flaw in the model but at the boundary between environments: the testing environment is separate from production, but it holds full copies of the code and engineers must enter it every day, so one employee credential is enough to break the separation. Separating environments means nothing if the same account works in both.
+
+The incident comes amid a wave of AI-driven intrusions reported in the past month, and at a direct political moment: the major AI companies have been summoned to testify before Congress in February, and the incoming chair of the House Energy and Commerce Committee announced that hearing the same day.
 
 In a formal disclosure to the US Securities and Exchange Commission, Alphabet, Google's parent company, acknowledged that an attacker gained access between 24 and 25 December to a standalone cloud testing environment hosting Gemini models, and obtained copies of code from two of the company's publicly available models: Gemini 4 Hydrogen and Gemini 4 Carbon. The disclosure was filed on Tuesday 29 December under Item 1.05 of Form 8-K, the section reserved for material cybersecurity incidents, and the same day Google published a post on its security blog by Heather Adkins, vice president of security engineering, and Chris Betz, chief information security officer at Google Cloud.
 
