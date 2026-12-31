@@ -1,0 +1,33 @@
+---
+title: "Qatar is building its regulatory machine: a new privacy advisory, and a law that leaves the safeguards to the agency"
+date: "2026-12-31T16:04:02+03:00"
+category: "الخصوصية"
+slug: "qatar-ncsa-privacy-compliance-year"
+summary: "Qatar's National Cyber Security Agency has published an advisory note on privacy-enhancing technologies, prepared by its Personal Data Privacy Protection Department and addressed to entities covered by Law No. 13 of 2016 on the protection of personal data privacy that collect and"
+cover: "/assets/covers/qatar-ncsa-privacy-compliance-year.webp"
+tags: ["Qatar", "National Cyber Security Agency", "data protection", "Law 13 of 2016", "data classification", "cloud computing", "governance"]
+---
+
+Qatar's National Cyber Security Agency has published an advisory note on privacy-enhancing technologies, prepared by its Personal Data Privacy Protection Department and addressed to entities covered by Law No. 13 of 2016 on the protection of personal data privacy that collect and process personal data. The Peninsula carried the details of the note on 27 December.
+
+The note's stated aim is to go beyond listing legal requirements and help entities translate them into practical measures and governance structures, to support accountability and embed personal data privacy management in day-to-day work. It says it does not replace the law and is not exhaustive, and that Qatari legislation prevails in any conflict.
+
+The most important thing in the note is not what it asks but what it rules out. It states plainly that the entity concerned "bears full legal responsibility regarding any practices relating to its own personal data privacy protection", including reviewing and updating its policies and procedures periodically. The note is not a legal shield, and it should not be read as one.
+
+The legal basis for all of this has two layers. Amiri Decision No. 1 of 2021 established the agency and assigned the Personal Data Privacy Protection Department responsibility for implementing Law No. 13 of 2016 and related decisions. Article 27 of the law gives the department the authority to take the measures needed to enforce its provisions. Article 8, paragraph 3, is the one worth pausing on: it assigns the department the job of determining the administrative, technical and physical safeguards that entities must observe.
+
+That paragraph moves where the decision sits. In many regimes the entity decides its own controls and is then questioned about outcomes; here the competent body determines the safeguards and the processing entity implements them. Anyone building a system on the principle of "we know what is best for us" will find a regulator setting the floor, not a menu.
+
+The note is part of a path the agency built through the year, and that path should be read as a whole rather than as scattered items. In January Qatar Navigation (Milaha) completed its compliance roadmap under the National Information Assurance Standard, renewed its certification and extended coverage across the organisation. In April the agency launched a Cloud Computing Privacy Assessment Tool to help public and private entities measure their practices and identify gaps. In June it set out a unified five-tier data classification framework to guide organisations in managing information by sensitivity and permitted audience. In July it published the second part of a joint white paper with the GSMA on securing Qatar's telecom networks. In October it signed a memorandum of understanding with CREST International on standards and mutual recognition of penetration testing providers, and reported that its National Digital Safety Initiative had reached 59,667 beneficiaries across 322 participating institutions.
+
+In practice the most important of these is the five-tier classification framework, because protection is built on classification, not on intention. An entity that cannot say which of its systems holds the most sensitive data, who can reach it and where it is transferred cannot protect anything in particular, and ends up protecting everything equally, which is to say protecting nothing in reality. The major breaches in the region and beyond usually begin with a company that knows it holds important data but not exactly where that data sits.
+
+The cloud privacy assessment tool deserves attention for a practical reason: few entities today keep their data inside a building they own. The question the tool raises is not "is the cloud secure" but who can read our data, under which law, and whether we can retrieve it and leave if we decide to. Those are contractual questions before they are technical ones, and they are usually asked once at signature and never again.
+
+The telecom paper with the GSMA concerns the layer all data passes through. A network operator carries not only its customers' content but sees who calls whom and when, and that metadata alone reveals a great deal. Mutual recognition of penetration testing providers with CREST addresses a practical problem: whoever buys a test usually does not know who performed it or what it covered, so a certificate becomes a substitute for the question. It is an incomplete substitute, because a good test is measured by what it tried to break, not by who signed it.
+
+Also on that path, in October the agency held the fifth Annual Cyber Governance and Assurance Conference, and in August it widened its Cybersecurity Youth Camp to include remote participation for more than a thousand students, alongside the seventh cohort of its capacity development programme at the National Cyber Security Academy. The agency is building three layers at once: a regulatory base, assessment tools and people.
+
+So what does this mean for the reader? If you work at a Qatari entity that collects personal data, this year's output is not press releases but documents you should already hold: a classification of your data, an assessment of your cloud practices, a privacy policy you review periodically, and a named owner who knows they carry full responsibility. And if you are an individual dealing with a Qatari entity, the standard you can hold them to is simple: do you know where my data is, who reads it, and why you keep it.
+
+What remains is the gap no regulation closes: the law sets the safeguard, and the entity is the one that uses it or ignores it. That is why the most honest line in the note is the one denying it the status of a shield. A mature regulator is measured not by how many guides it issues but by how many entities can prove, on a single page, where their most sensitive data lives and who can reach it.
