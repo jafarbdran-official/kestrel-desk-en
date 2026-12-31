@@ -1,12 +1,20 @@
 ---
 title: "PaperCut patches seven flaws exploited on internet-facing print servers"
 date: "2026-12-30T09:52:00+03:00"
+updated: "2026-12-31T15:58:00+03:00"
 category: "ثغرات وبرمجيات"
 slug: "papercut-seven-zero-days-print-servers"
 summary: "PaperCut released two security updates on 29 December, 26.0.8 and 25.0.15, closing seven vulnerabilities that attackers have used on print servers exposed to the internet. In its bulletin the company"
 cover: "/assets/covers/papercut-seven-zero-days-print-servers.webp"
 tags: ["PaperCut", "exploited flaws", "print servers", "remote code execution", "privilege escalation", "artificial intelligence", "patching"]
 ---
+Update, 31 December 2026:
+
+The US Cybersecurity and Infrastructure Security Agency added four PaperCut NG/MF flaws to its Known Exploited Vulnerabilities catalogue on 30 December and set a remediation deadline of 2 January 2027. They are: a weak authentication flaw in Release Station XML-RPC functionality that lets an unauthenticated attacker obtain a valid authentication token (9.3); insufficient granularity of access control in an external API that lets an authenticated low-privilege user modify restricted security settings (7.1); external control of a file path that lets an attacker write content to locations the application server account can write to (5.9); and deserialization of untrusted data allowing code execution with application server privileges (9.2). The last two affect MF instances only.
+
+PaperCut released the patch for the first on 10 December and the rest this week. It said it is aware of a small number of attacks on servers reachable from the internet, and urged customers to update immediately or limit internet exposure and disconnect the server until patching is complete.
+
+The company listed indicators worth checking: unfamiliar accounts or names mimicking administrators, accounts created and quickly deleted, unexpected changes to administrator rights, unknown scan actions and settings, unexpected plug-ins in the server/lib-ext directory, a missing, shortened or altered server.log, and unexplained service restarts. For anyone who has not patched, what was a warning yesterday is now a deadline two days away.
 
 PaperCut released two security updates on 29 December, 26.0.8 and 25.0.15, closing seven vulnerabilities that attackers have used on print servers exposed to the internet. In its bulletin the company said analysis showed attacks chained up to four vulnerabilities to reach remote code execution on the Application Server, and that it is aware of a small number of attacks before the release and has not confirmed a later wave.
 
