@@ -1,7 +1,7 @@
 ---
 title: "From MTN to Zain Syria: what actually changes on the phones of 6.3 million subscribers from January 1"
 date: "2026-12-31"
-category: ""
+category: "أخبار تقنية"
 slug: "mtn-zain-syria-network-rebrand"
 summary: "Zain Syria has taken over management of MTN Syria's network after paying $747 million in licence fees, with operations starting on January 1, 2027 under the temporary code «417-02» ahead of the brand launch, and the company says SIM cards, balances and bundles remain unchanged."
 cover: "/assets/covers/mtn-zain-syria-network-rebrand.webp"
