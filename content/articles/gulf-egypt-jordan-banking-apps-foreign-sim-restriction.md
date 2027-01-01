@@ -1,12 +1,22 @@
 ---
 title: "A local SIM or no app: Gulf, Egyptian and Jordanian banks redraw trust in travellers' phones"
 date: "2027-01-01T00:04:49+03:00"
+updated: "2027-01-01T23:05:00+03:00"
 category: "أمن الشركات"
 slug: "gulf-egypt-jordan-banking-apps-foreign-sim-restriction"
 summary: "Over the past week, a traveller standing in an airport abroad can open their bank's app and find nothing but a refusal. In Saudi Arabia, the Media and Banking Awareness Committee of the Saudi banks said on 20 December that some banks now require a SIM issued by a Saudi telecoms o"
 cover: "/assets/covers/gulf-egypt-jordan-banking-apps-foreign-sim-restriction.webp"
 tags: ["banking apps", "international roaming", "local SIM", "online fraud", "Saudi Arabia", "Egypt", "Jordan", "Kuwait", "account protection"]
 ---
+Update, 1 January 2027
+
+The Central Bank of Jordan's decision took effect today, 1 January 2027. From today until 9 January, a financial or banking app cannot be used from outside the Kingdom except through a Jordanian line with international roaming activated, as the central bank announced on 27 December. Access returns through all local and international networks from 10 January, once banks and electronic payment companies have completed additional technical and security requirements.
+
+The executive director of the central bank's cybersecurity incident response unit for the financial and banking sector, Ibrahim Al-Shafei, said the bank has imposed mandatory security requirements on banks and financial service providers, and that an earlier restriction period lasted about seventeen days and did not touch incoming transfers from expatriates, but was limited to logging into accounts and moving money inside them, including paying bills.
+
+No breach has been announced in any of the three countries. The chief executive of the National Bank of Egypt, Mohamed El-Etreby, said in televised remarks that Egyptian banks have not been breached and that the restrictions are temporary and precautionary.
+
+For travellers today: activate roaming on your national line before you leave and keep it active, check with your bank whether it requires a national SIM, and keep a second channel to your account, since the call centre remains available. The Central Bank of Jordan notes in its statement that banks and payment companies do not ask for data to be updated through links, and that a password or verification code is not to be shared with anyone.
 
 Over the past week, a traveller standing in an airport abroad can open their bank's app and find nothing but a refusal. In Saudi Arabia, the Media and Banking Awareness Committee of the Saudi banks said on 20 December that some banks now require a SIM issued by a Saudi telecoms operator to sign in to their apps from outside the Kingdom, and that the step is a precautionary measure to protect accounts, funds and data. In Egypt, Banque Misr began applying the condition on 28 December, and the National Bank of Egypt and the Commercial International Bank announced similar measures restricting use of their apps from abroad to an Egyptian SIM with international roaming activated. In Jordan, the central bank announced on 27 December that from 1 to 9 January 2027 access to financial and banking apps from outside the Kingdom will be limited to Jordanian telecom lines with roaming activated, and that access will return across all local and international networks from 10 January once banks and e-payment companies complete additional technical and security requirements.
 
