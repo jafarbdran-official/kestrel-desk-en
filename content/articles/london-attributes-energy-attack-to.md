@@ -2,6 +2,7 @@
 title: "London attributes the energy attack to a Russian intelligence unit: what it means to name the culprit before naming the damage"
 date: "2026-12-14"
 category: "Tech News"
+sections: ["Cyber Warfare"]
 slug: "london-attributes-energy-attack-to"
 summary: "On 14 December, the British government said Russia \"almost certainly\" carried out a cyber-attack on the UK energy sector in June, and attributed it to a unit known as Centre 16 inside Russia's Federal Security Service. The government said the impact was limited and \"at no point threatened Britain's energy supply\", but added that \"the hostile intent was clear\", according to the BBC and The Guardian."
 cover: "/assets/covers/london-attributes-energy-attack-to.webp"
