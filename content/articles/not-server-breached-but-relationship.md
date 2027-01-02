@@ -2,6 +2,7 @@
 title: "Not a server breached but a relationship: how Russian intelligence tries to take a Finnish official's Signal account"
 date: "2026-12-18"
 category: "Tech News"
+sections: ["Cyber Warfare"]
 slug: "not-server-breached-but-relationship"
 summary: "On 17 December, Finland's Security and Intelligence Service said Russian intelligence services had tried to hijack the Signal accounts of Finnish government employees working on foreign and security policy, according to Associated Press."
 cover: "/assets/covers/not-server-breached-but-relationship.webp"
