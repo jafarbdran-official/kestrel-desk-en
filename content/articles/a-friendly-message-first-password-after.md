@@ -2,6 +2,7 @@
 title: "A friendly message first, a password after: how TA393 builds a relationship with a Gulf target before robbing it"
 date: "2026-12-16"
 category: "Tech News"
+sections: ["Cyber Warfare"]
 slug: "a-friendly-message-first-password-after"
 summary: "On 16 December, Proofpoint published research on an espionage cluster it calls TA393, saying it had tracked the activity from November 2025 to September 2026 and that it primarily targets government, investment and energy organisations in the United Arab Emirates and Saudi Arabia, along with consultancies, law firms and advisory institutions working with them."
 cover: "/assets/covers/a-friendly-message-first-password-after.webp"
