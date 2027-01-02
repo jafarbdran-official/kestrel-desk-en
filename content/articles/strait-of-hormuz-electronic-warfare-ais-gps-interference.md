@@ -2,6 +2,7 @@
 title: "Strait of Hormuz: a warning about navigation interference, and ships asked to report the interference itself"
 date: "2027-01-02T15:00:26+03:00"
 category: "أخبار تقنية"
+sections: ["Cyber Warfare"]
 slug: "strait-of-hormuz-electronic-warfare-ais-gps-interference"
 summary: "On 2 January, Britain's UKMTO, which handles maritime security, issued a short advisory to ships in the Strait of Hormuz: it is \"aware of significant military activity in the Strait of Hormuz\", mariners should note \"the potential for elevated electronic interference, including di"
 cover: "/assets/covers/strait-of-hormuz-electronic-warfare-ais-gps-interference.webp"
