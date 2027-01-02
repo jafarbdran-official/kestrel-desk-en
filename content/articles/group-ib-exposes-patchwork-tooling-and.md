@@ -2,6 +2,7 @@
 title: "Group-IB exposes Patchwork tooling and BADNEWS malware used against government and telecom targets in Pakistan"
 date: "2026-12-06"
 category: "Vulnerabilities"
+sections: ["Cyber Warfare"]
 slug: "group-ib-exposes-patchwork-tooling-and"
 summary: "Group-IB researchers found two open directories run by Patchwork, an India-nexus threat actor. The files show how the group runs attacks on government, telecom and internet service provider networks in Pakistan and neighboring countries. Group-IB attributes the activity to Patchwork with high confidence and says it used only publicly available data and bypassed no access controls."
 cover: "/assets/covers/group-ib-exposes-patchwork-tooling-and.webp"
