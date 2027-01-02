@@ -2,6 +2,7 @@
 title: "Kaspersky uncovers HiveMind backdoor plugin in espionage campaign against Russia and Belarus"
 date: "2026-12-08"
 category: "Vulnerabilities"
+sections: ["Cyber Warfare"]
 slug: "kaspersky-hivemind-eagerbee-plugin"
 summary: "Kaspersky researchers revealed a new, previously unknown plugin named HiveMind and linked three backdoors to an espionage campaign targeting organizations in Russia and Belarus, according to Security Affairs."
 cover: "/assets/covers/kaspersky-hivemind-eagerbee-plugin.webp"
