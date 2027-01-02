@@ -2,6 +2,7 @@
 title: "A fake conference invitation and a real backdoor: an Iranian espionage campaign targets the experts journalists call about Iran"
 date: "2026-12-18"
 category: "Tech News"
+sections: ["Cyber Warfare"]
 slug: "a-fake-conference-invitation-and-real"
 summary: "On 17 December, the security firm Iru published a report saying that a group \"likely\" linked to the Iranian government had built pages imitating CBS News and the Atlantic Council to push espionage targets among former officials and academics to register as guests or book meetings, according to CyberScoop."
 cover: "/assets/covers/a-fake-conference-invitation-and-real.webp"
