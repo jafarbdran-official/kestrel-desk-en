@@ -2,6 +2,7 @@
 title: "From intrusion to full control in thirteen hours: how agentic frameworks changed what patching means"
 date: "2026-12-15"
 category: "Vulnerabilities"
+sections: ["Cyber Warfare"]
 slug: "from-intrusion-to-full-control-in"
 summary: "On 14 December, Associated Press reported, citing research from three cybersecurity firms, that several US federal, state and local government agencies had been targeted in attacks exploiting a recently disclosed vulnerability in Microsoft software, that the researchers described an artificial-intelligence-driven campaign which gave attackers access to a broad spectrum of government services and systems, and that…"
 cover: "/assets/covers/from-intrusion-to-full-control-in.webp"
