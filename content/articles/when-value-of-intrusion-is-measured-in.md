@@ -2,6 +2,7 @@
 title: "When the value of an intrusion is measured in days: how the Philippine Coast Guard became a target of espionage that follows planning in real time"
 date: "2026-12-15"
 category: "Tech News"
+sections: ["Cyber Warfare"]
 slug: "when-value-of-intrusion-is-measured-in"
 summary: "On 14 December, the Philippine Star reported the findings of an investigation by a cybersecurity firm, which said a China-linked espionage operation targeted organisations in at least 23 countries, that the Philippine Coast Guard received more hacking commands than any other identified victim, and that what was sought were documents on deployments in the West Philippine Sea and on US military activities in the…"
 cover: "/assets/covers/when-value-of-intrusion-is-measured-in.webp"
