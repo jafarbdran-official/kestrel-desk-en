@@ -2,6 +2,7 @@
 title: "A government mailbox delivers a human trap: how StormBamboo borrowed a Nepalese government's trust to hunt Tibetan organisations"
 date: "2026-12-13"
 category: "Tech News"
+sections: ["Cyber Warfare"]
 slug: "a-government-mailbox-delivers-human"
 summary: "In early September 2026, weeks after the Nepal-Tibet floods of 26 August, a cyber espionage group sent emails to more than two hundred recipients, most of them Tibetan and Nepalese organisations, asking for help verifying the numbers of dead and missing. The messages did not come from a suspicious domain."
 cover: "/assets/covers/a-government-mailbox-delivers-human.webp"
