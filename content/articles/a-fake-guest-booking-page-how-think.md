@@ -2,6 +2,7 @@
 title: "A fake guest-booking page: how think tanks are targeted in the language of press invitations"
 date: "2026-12-18"
 category: "Tech News"
+sections: ["Cyber Warfare"]
 slug: "a-fake-guest-booking-page-how-think"
 summary: "On 17 December the cybersecurity firm Iru published a report on an espionage campaign it attributed with moderate confidence to a group linked to the Iranian government, targeting researchers and former officials through sites resembling CBS News and the Atlantic Council, including fake guest-booking and meeting-registration forms."
 cover: "/assets/covers/a-fake-guest-booking-page-how-think.webp"
