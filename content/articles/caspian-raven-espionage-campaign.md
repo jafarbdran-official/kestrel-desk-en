@@ -2,6 +2,7 @@
 title: "Caspian Raven: an espionage campaign targeting energy and defence in Central Asia, and 36 organisations between April and November"
 date: "2026-12-12"
 category: "Tech News"
+sections: ["Cyber Warfare"]
 slug: "caspian-raven-espionage-campaign"
 summary: "Check Point Research has uncovered a cyber espionage campaign targeting energy, defence, government and aviation organisations across Central Asia and the Caucasus. Tracked as Caspian Raven, it targeted 36 organisations and systems between April and early November 2026, with confirmed network compromises and data theft in some cases. The company's head of research, Eli Smadja, published the findings on 9 December."
 cover: "/assets/covers/caspian-raven-espionage-campaign.webp"
