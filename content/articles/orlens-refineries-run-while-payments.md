@@ -2,6 +2,7 @@
 title: "Orlen's refineries run while payments stumble: how an energy giant's systems were built to work as an island"
 date: "2026-12-17"
 category: "Tech News"
+sections: ["Cyber Warfare"]
 slug: "orlens-refineries-run-while-payments"
 summary: "Update, 20 December 2026: Poland's digital affairs minister, Krzysztof Gawkowski, confirmed on 18 December that the Orlen attack was carried out with ransomware and that government security services were assisting the company, according to The Record and heise online."
 cover: "/assets/covers/orlens-refineries-run-while-payments.webp"
